@@ -1,88 +1,125 @@
 <div align="center">
-
-<!-- Placeholder image: replace with your own hosted image URL -->
-<!-- <img src="https://your-image-url/avatar.png" width="160" alt="profile" style="border-radius:50%; border:3px solid #00f0ff;" /> -->
-
-<img src="https://komarev.com/ghpvc/?username=AhmadRifai19&color=00f0ff&style=flat" alt="profile views" />
-
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:00f0ff,50:7b2ff7,100:ff2bd6&text=Ahmad%20Rifai&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Stay%20pixelated.%20Stay%20curious.&descAlignY=58&descSize=18&animation=fadeIn" alt="header" width="100%" />
+ 
+<a href="https://github.com/AhmadRifai19">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Ahmad+Rifai+%F0%9F%91%8B;[Your+role]+%7C+Cyber+Enthusiast;Learning+Java+%26+Python;Building+things+in+the+neon+grid+%E2%9A%A1" alt="typing intro" />
+</a>
+ 
+<br/>
+ 
+<img src="https://komarev.com/ghpvc/?username=AhmadRifai19&color=7b2ff7&style=for-the-badge&label=PROFILE+VIEWS" alt="profile views" />
+<a href="https://github.com/AhmadRifai19?tab=followers">
+  <img src="https://img.shields.io/github/followers/AhmadRifai19?style=for-the-badge&logo=github&color=00f0ff&labelColor=0d1117" alt="followers" />
+</a>
+ 
 </div>
-
+ 
 ---
-
+ 
+## ⚡ About Me
+ 
+```text
+> whoami
+  Ahmad Rifai
+ 
+> status
+  🔭 Working on   : [project / goal]
+  🌱 Learning     : [e.g. Java, Python, cybersecurity]
+  💡 Love         : [hobbies / interests]
+  📫 Reach me     : [email]
+```
+ 
+---
+ 
+## 🛠️ Tech Stack
+ 
 <div align="center">
-
-# <span style="color:#00f0ff">Hi there,</span> <span style="color:#ff2bd6">I'm</span> Ahmad Rifai 👋
-
-***[Your role — e.g. cyber enthusiast / developer / student]***
-*Pursuing [what you build / learn] in the neon grid. 🌆⚡*
-
-[![@AhmadRifai19](https://img.shields.io/badge/GitHub-AhmadRifai19-00f0ff?style=for-the-badge&logo=github&logoColor=00f0ff)](https://github.com/AhmadRifai19)
-
+ 
+<img src="https://skillicons.dev/icons?i=java,python,git,github,linux,vscode&theme=dark" alt="skills" />
+ 
 </div>
-
+ 
+<details>
+<summary><b>➕ Show more tools</b></summary>
+<br/>
+ 
+Edit the `i=` list above. Available icon IDs: [skillicons.dev](https://skillicons.dev)
+ 
+Examples: `html,css,js,ts,react,nodejs,mysql,docker,figma`
+ 
+</details>
+ 
 ---
-
-## <span style="color:#ff2bd6">▚▚▚</span> <span style="color:#00f0ff">//</span> ABOUT ME
-
-- 🔭 **Currently working on:** [project / goal]
-- 🌱 **Currently learning:** [topics — e.g. Python, Java, cybersecurity]
-- 💡 **What I love:** [hobbies / interests]
-- 📫 **Reach me:** [email] · [LinkedIn] · [Instagram]
-
+ 
+## 📌 Featured Projects
+ 
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/AhmadRifai19/project-one">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=AhmadRifai19&repo=project-one&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f0ff&text_color=ffffff&icon_color=ff2bd6" alt="project one" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/AhmadRifai19/project-two">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=AhmadRifai19&repo=project-two&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f0ff&text_color=ffffff&icon_color=ff2bd6" alt="project two" />
+      </a>
+    </td>
+  </tr>
+</table>
+ 
+> Replace `project-one` and `project-two` with your real repo names.
+ 
 ---
-
-## <span style="color:#ff2bd6">▚▚▚</span> <span style="color:#00f0ff">//</span> STACK
-
+ 
+## 📊 GitHub Stats
+ 
 <div align="center">
-
-[![Java](https://img.shields.io/badge/Java-00f0ff?style=flat-square&logo=openjdk&logoColor=00f0ff)](#)
-[![Python](https://img.shields.io/badge/Python-ff2bd6?style=flat-square&logo=python&logoColor=ff2bd6)](#)
-[![Git](https://img.shields.io/badge/Git-7b2ff7?style=flat-square&logo=git&logoColor=7b2ff7)](#)
-
+ 
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AhmadRifai19&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f0ff&text_color=ffffff&icon_color=ff2bd6" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadRifai19&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f0ff&text_color=ffffff&icon_color=ff2bd6" alt="top languages" />
+ 
+<br/>
+ 
+<img src="https://streak-stats.demolab.com?user=AhmadRifai19&theme=radical&hide_border=true&background=0d1117&ring=00f0ff&fire=ff2bd6&currStreakLabel=00f0ff" alt="streak" />
+ 
 </div>
-
-> Swap these for the tools you actually use. More badges: [shields.io](https://shields.io)
-
+ 
+<details>
+<summary><b>📈 Contribution activity graph</b></summary>
+<br/>
+ 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AhmadRifai19&bg_color=0d1117&color=00f0ff&line=ff2bd6&point=ffffff&area=true&hide_border=true" alt="activity graph" width="100%" />
+ 
+</details>
+ 
 ---
-
-## <span style="color:#ff2bd6">▚▚▚</span> <span style="color:#00f0ff">//</span> STATS
-
+ 
+## 🐍 Contribution Snake
+ 
 <div align="center">
-
-[![My GitHub Stats](https://github-readme-stats.vercel.app/api?username=AhmadRifai19&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f0ff&text_color=ffffff&icon_color=ff2bd6)](https://github.com/AhmadRifai19)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadRifai19&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f0ff&text_color=ffffff&icon_color=ff2bd6)](https://github.com/AhmadRifai19)
-
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AhmadRifai19/AhmadRifai19/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AhmadRifai19/AhmadRifai19/output/github-snake.svg" />
+  <img alt="snake animation" src="https://raw.githubusercontent.com/AhmadRifai19/AhmadRifai19/output/github-snake-dark.svg" />
+</picture>
+ 
 </div>
-
+ 
 ---
-
-<!-- FEATURED -->
-
-| Project | Description | Tech |
-| --- | --- | --- |
-| [project-name](https://github.com/AhmadRifai19/project-name) | Short description of what it does | [Tech] |
-
-> One row per repo you want to highlight.
-
----
-
-## <span style="color:#ff2bd6">▚▚▚</span> <span style="color:#00f0ff">//</span> CONNECT
-
+ 
+## 🌐 Connect
+ 
 <div align="center">
-
-[![Email](https://img.shields.io/badge/Email-ff2bd6?style=flat-square&logo=gmail&logoColor=ff2bd6)](mailto:your-email@example.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-00f0ff?style=flat-square&logo=linkedin&logoColor=00f0ff)](https://linkedin.com/in/your-handle)
-[![Instagram](https://img.shields.io/badge/Instagram-7b2ff7?style=flat-square&logo=instagram&logoColor=7b2ff7)](https://instagram.com/your-handle)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00f0ff?style=flat-square&logo=vercel&logoColor=00f0ff)](https://your-website.com)
-
+ 
+<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-ff2bd6?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
+<a href="https://linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-00f0ff?style=for-the-badge&logo=linkedin&logoColor=black" alt="linkedin" /></a>
+<a href="https://instagram.com/your-handle"><img src="https://img.shields.io/badge/Instagram-7b2ff7?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram" /></a>
+<a href="https://your-website.com"><img src="https://img.shields.io/badge/Portfolio-00f0ff?style=for-the-badge&logo=vercel&logoColor=black" alt="portfolio" /></a>
+ 
 </div>
-
----
-
-<div align="center">
-
-![snake gif](https://github.com/AhmadRifai19/AhmadRifai19/blob/output/github-snake-dark.svg)
-
-*"Stay pixelated. Stay curious."* ⚡
-
-</div>
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:ff2bd6,50:7b2ff7,100:00f0ff&section=footer" alt="footer" width="100%" />
+ 
