@@ -36,8 +36,8 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
 <div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg?v=3">
-  <img alt="Mission telemetry: 1 year on GitHub, 1234 contributions, 89 active days, longest streak 12 days" src="./assets/singularity-telemetry-light.svg?v=3" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/orbit-telemetry-dark.svg">
+  <img alt="Mission telemetry: 1 year on GitHub, 1234 contributions, 89 active days, longest streak 12 days" src="./assets/orbit-telemetry-light.svg" width="100%">
 </picture>
 
 </div>
