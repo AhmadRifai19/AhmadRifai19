@@ -20,8 +20,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-    <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 1234 contributions in 12 months, ... active days, longest streak ... days, 0 stars, 0 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg?v=3">
+    <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 1234 contributions in 12 months, ... active days, longest streak ... days, 0 stars, 0 followers." src="./assets/singularity-telemetry-light.svg?v=3" width="100%">
   </picture>
 </p>
 
@@ -46,7 +46,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-end-dark.svg">
-    <img alt="End of transmission. See you on the other side." src="./assets/singularity-end-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-end-dark.svg?v=3">
+    <img alt="End of transmission. See you on the other side." src="./assets/singularity-end-light.svg?v=3" width="100%">
   </picture>
 </p>
