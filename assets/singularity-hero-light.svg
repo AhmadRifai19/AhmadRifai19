@@ -12,7 +12,7 @@
 
 <!-- 2. Black hole shadow -->
 <circle cx="600" cy="230" r="68" fill="#f3f1ec"/>
-<circle cx="600" cy="230" r="68" fill="none" stroke="#0c0b0a" stroke-width="3" stroke-opacity="0.95"/>
+<circle cx="600" cy="230" r="68" fill="none" stroke="#0c0b0a" stroke-width="2" stroke-opacity="0.5"/>
 <circle cx="600" cy="230" r="78.19999999999999" fill="none" stroke="#2a2723" stroke-width="1.5" stroke-opacity="0.6"/>
 
 <!-- 3. Front side of disk (in front of black hole) -->
