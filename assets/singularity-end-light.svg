@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="End of transmission. See you on the other side"><rect width="1200" height="170" fill="#f3f1ec"/><circle cx="600" cy="2534" r="2400" fill="#e4e1d9"/><text x="606" y="62" text-anchor="middle" font-family="'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-weight="300" font-size="22" letter-spacing="12" fill="#14161c">END OF TRANSMISSION</text><text x="600" y="90" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2.5" fill="#5a6070">@AHMADRIFAI19  ·  SEE YOU ON THE OTHER SIDE</text><rect x="0.5" y="0.5" width="1199" height="169" rx="14" fill="none" stroke="#d6d9df"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
+<defs>
+  <clipPath id="frame"><rect width="1200" height="170" rx="14"/></clipPath>
+  <radialGradient id="sun" cx="600" cy="134" r="420" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 134) scale(1 0.32) translate(-600 -134)">
+    <stop offset="0" stop-color="#0c0b0a" stop-opacity="0.35"/><stop offset="0.25" stop-color="#3d3832" stop-opacity="0.12"/><stop offset="1" stop-color="#3d3832" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="170" fill="#f3f1ec"/>
+  <ellipse cx="600" cy="134" rx="420" ry="134" fill="url(#sun)"/>
+  <circle cx="600" cy="2534" r="2400" fill="#e4e1d9"/>
+  <g text-anchor="middle">
+    <text x="600" y="62" font-family="'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-weight="300" font-size="22" letter-spacing="12" fill="#14161c">END OF TRANSMISSION</text>
+    <text x="600" y="90" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2.5" fill="#5a6070">@AHMADRIFAI19 · SEE YOU ON THE OTHER SIDE</text>
+  </g>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="169" rx="14" fill="none" stroke="#d6d9df"/>
+</svg>
