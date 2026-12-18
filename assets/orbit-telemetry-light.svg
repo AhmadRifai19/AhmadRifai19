@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460">
+<defs>
+  <linearGradient id="tbg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f6f4ee"/>
+    <stop offset="1" stop-color="#e9e5da"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="1199" height="459" rx="12" fill="url(#tbg)" stroke="#d3d6db"/>
+
+<text x="40" y="48" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" letter-spacing="4" fill="#0b5cad">MISSION TELEMETRY</text>
+<text x="1160" y="48" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#5b6170">HORIZON I · @AHMADRIFAI19</text>
+<line x1="40" y1="62" x2="1160" y2="62" stroke="#d3d6db"/>
+
+<text x="200" y="90" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="2" fill="#5b6170">CONTRIBUTIONS · MONTHLY ORBIT</text>
+<polygon points="200,186 225,192.7 243.3,211 250,236 243.3,261 225,279.3 200,286 175,279.3 156.7,261 150,236 156.7,211 175,192.7" fill="none" stroke="#d3d6db" stroke-width="1" opacity="0.5"/><polygon points="200,136 250,149.4 286.6,186 300,236 286.6,286 250,322.6 200,336 150,322.6 113.4,286 100,236 113.4,186 150,149.4" fill="none" stroke="#d3d6db" stroke-width="1" opacity="0.5"/><polygon points="200,86 275,106.1 329.9,161 350,236 329.9,311 275,365.9 200,386 125,365.9 70.1,311 50,236 70.1,161 125,106.1" fill="none" stroke="#d3d6db" stroke-width="1" opacity="0.9"/><line x1="200" y1="236" x2="200" y2="86" stroke="#d3d6db" stroke-width="1" opacity="0.45"/><line x1="200" y1="236" x2="275" y2="106.1" stroke="#d3d6db" stroke-width="1" opacity="0.45"/><line x1="200" y1="236" x2="329.9" y2="161" stroke="#d3d6db" stroke-width="1" opacity="0.45"/><line x1="200" y1="236" x2="350" y2="236" stroke="#d3d6db" stroke-width="1" opacity="0.45"/><line x1="200" y1="236" x2="329.9" y2="311" stroke="#d3d6db" stroke-width="1" opacity="0.45"/><line x1="200" y1="236" x2="275" y2="365.9" stroke="#d3d6db" stroke-width="1" opacity="0.45"/><line x1="200" y1="236" x2="200" y2="386" stroke="#d3d6db" stroke-width="1" opacity="0.45"/><line x1="200" y1="236" x2="125" y2="365.9" stroke="#d3d6db" stroke-width="1" opacity="0.45"/><line x1="200" y1="236" x2="70.1" y2="311" stroke="#d3d6db" stroke-width="1" opacity="0.45"/><line x1="200" y1="236" x2="50" y2="236" stroke="#d3d6db" stroke-width="1" opacity="0.45"/><line x1="200" y1="236" x2="70.1" y2="161" stroke="#d3d6db" stroke-width="1" opacity="0.45"/><line x1="200" y1="236" x2="125" y2="106.1" stroke="#d3d6db" stroke-width="1" opacity="0.45"/>
+<polygon points="200,206.2 222.8,196.5 266.9,197.4 315.8,236 329.9,311 265.4,349.2 200,320.2 167.5,292.2 110.4,287.8 63.2,236 121,190.4 178.9,199.5" fill="#0b5cad" fill-opacity="0.12" stroke="#0b5cad" stroke-width="1.8"/>
+<circle cx="200" cy="206.2" r="3" fill="#0b5cad"/><circle cx="222.8" cy="196.5" r="3" fill="#0b5cad"/><circle cx="266.9" cy="197.4" r="3" fill="#0b5cad"/><circle cx="315.8" cy="236" r="3" fill="#0b5cad"/><circle cx="329.9" cy="311" r="3" fill="#0b5cad"/><circle cx="265.4" cy="349.2" r="3" fill="#0b5cad"/><circle cx="200" cy="320.2" r="3" fill="#0b5cad"/><circle cx="167.5" cy="292.2" r="3" fill="#0b5cad"/><circle cx="110.4" cy="287.8" r="3" fill="#0b5cad"/><circle cx="63.2" cy="236" r="3" fill="#0b5cad"/><circle cx="121" cy="190.4" r="3" fill="#0b5cad"/><circle cx="178.9" cy="199.5" r="3" fill="#0b5cad"/>
+<text x="200" y="69" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="9" letter-spacing="1" fill="#5b6170">JAN</text><text x="347.2" y="154" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="9" letter-spacing="1" fill="#5b6170">MAR</text><text x="347.2" y="324" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="9" letter-spacing="1" fill="#5b6170">MAY</text><text x="200" y="409" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="9" letter-spacing="1" fill="#5b6170">JUL</text><text x="52.8" y="324" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="9" letter-spacing="1" fill="#5b6170">SEP</text><text x="52.8" y="154" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="9" letter-spacing="1" fill="#5b6170">NOV</text>
+<text x="200" y="420" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#0b5cad">1,234 TOTAL · PEAK 171</text>
+
+<g>
+<rect x="470" y="88" width="350" height="108" rx="8" fill="#0c0d10" opacity="0.16"/>
+<line x1="470" y1="88" x2="510" y2="88" stroke="#0b5cad" stroke-width="2"/>
+<text x="492" y="118" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2.5" fill="#5b6170">MISSION ELAPSED</text>
+<text x="492" y="160" font-family="'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-weight="200" font-size="40" fill="#15171e">1</text>
+<text x="492" y="180" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#0b5cad">YEAR ON GITHUB</text>
+</g><g>
+<rect x="830" y="88" width="350" height="108" rx="8" fill="#0c0d10" opacity="0.16"/>
+<line x1="830" y1="88" x2="870" y2="88" stroke="#0b5cad" stroke-width="2"/>
+<text x="852" y="118" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2.5" fill="#5b6170">CONTRIBUTIONS</text>
+<text x="852" y="160" font-family="'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-weight="200" font-size="40" fill="#15171e">1,234</text>
+<text x="852" y="180" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#0b5cad">LAST 12 MONTHS</text>
+</g><g>
+<rect x="470" y="208" width="350" height="108" rx="8" fill="#0c0d10" opacity="0.16"/>
+<line x1="470" y1="208" x2="510" y2="208" stroke="#0b5cad" stroke-width="2"/>
+<text x="492" y="238" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2.5" fill="#5b6170">ACTIVE DAYS</text>
+<text x="492" y="280" font-family="'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-weight="200" font-size="40" fill="#15171e">89</text>
+<text x="492" y="300" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#0b5cad">DAYS WITH SIGNAL</text>
+</g><g>
+<rect x="830" y="208" width="350" height="108" rx="8" fill="#0c0d10" opacity="0.16"/>
+<line x1="830" y1="208" x2="870" y2="208" stroke="#0b5cad" stroke-width="2"/>
+<text x="852" y="238" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2.5" fill="#5b6170">LONGEST BURN</text>
+<text x="852" y="280" font-family="'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-weight="200" font-size="40" fill="#15171e">12</text>
+<text x="852" y="300" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#0b5cad">DAY STREAK</text>
+</g><g>
+<rect x="470" y="328" width="350" height="108" rx="8" fill="#0c0d10" opacity="0.16"/>
+<line x1="470" y1="328" x2="510" y2="328" stroke="#0b5cad" stroke-width="2"/>
+<text x="492" y="358" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2.5" fill="#5b6170">STARS</text>
+<text x="492" y="400" font-family="'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-weight="200" font-size="40" fill="#15171e">0</text>
+<text x="492" y="420" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#0b5cad">EARNED</text>
+</g><g>
+<rect x="830" y="328" width="350" height="108" rx="8" fill="#0c0d10" opacity="0.16"/>
+<line x1="830" y1="328" x2="870" y2="328" stroke="#0b5cad" stroke-width="2"/>
+<text x="852" y="358" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2.5" fill="#5b6170">CREW</text>
+<text x="852" y="400" font-family="'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-weight="200" font-size="40" fill="#15171e">0</text>
+<text x="852" y="420" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#0b5cad">FOLLOWERS</text>
+</g>
+<text x="470" y="404" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2.5" fill="#5b6170">SPECTRAL COMPOSITION</text><rect x="470" y="416" width="207" height="14" fill="#0b5cad" opacity="1"/><text x="470" y="446" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1" fill="#5b6170">PYTHON 30%</text><rect x="680" y="416" width="207" height="14" fill="#0b5cad" opacity="0.72"/><text x="680" y="446" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1" fill="#5b6170">HTML 30%</text><rect x="890" y="416" width="102" height="14" fill="#0b5cad" opacity="0.52"/><text x="890" y="446" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1" fill="#5b6170">KOTLIN 15%</text><rect x="995" y="416" width="88" height="14" fill="#0b5cad" opacity="0.38"/><rect x="1086" y="416" width="53" height="14" fill="#0b5cad" opacity="0.26"/><rect x="1142" y="416" width="25" height="14" fill="#0b5cad" opacity="0.16"/>
+</svg>
