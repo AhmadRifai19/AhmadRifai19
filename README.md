@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-    <img alt="Ahmad Rifai — Cyber Enthusiast · Building things in the neon grid. Cinematic title card: a black hole whose accretion disk is drawn from 1234 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg?v=2">
+    <img alt="Ahmad Rifai — Cyber Enthusiast · Building things in the neon grid. Cinematic title card: a black hole whose accretion disk is drawn from 1234 contributions, one particle per day." src="./assets/singularity-hero-light.svg?v=2" width="100%">
   </picture>
 </p>
 
