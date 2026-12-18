@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:00f0ff,50:7b2ff7,100:ff2bd6&text=Ahmad%20Rifai&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Stay%20pixelated.%20Stay%20curious.&descAlignY=58&descSize=18&animation=fadeIn" alt="header" width="100%" />
  
 <a href="https://github.com/AhmadRifai19">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Ahmad+Rifai+%F0%9F%91%8B;[Your+role]+%7C+Cyber+Enthusiast;Learning+Java+%26+Python;Building+things+in+the+neon+grid+%E2%9A%A1" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Ahmad+Rifai+%F0%9F%91%8B;Cyber+Enthusiast+%E2%9A%A1;Learning+Java+%26+Python;Building+things+in+the+neon+grid" alt="typing intro" />
 </a>
  
 <br/>
@@ -22,12 +22,12 @@
 ```text
 > whoami
   Ahmad Rifai
- 
+
 > status
-  🔭 Working on   : [project / goal]
-  🌱 Learning     : [e.g. Java, Python, cybersecurity]
-  💡 Love         : [hobbies / interests]
-  📫 Reach me     : [email]
+  🔭 Working on   : Sistem Pakar Medis & backend project
+  🌱 Learning     : Java, Python, Web Development
+  💡 Love         : Coding, Cybersecurity, dan membangun hal baru
+  📫 Reach me     : ahmadrifai19@gmail.com
 ```
  
 ---
@@ -57,19 +57,17 @@ Examples: `html,css,js,ts,react,nodejs,mysql,docker,figma`
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/AhmadRifai19/project-one">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=AhmadRifai19&repo=project-one&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f0ff&text_color=ffffff&icon_color=ff2bd6" alt="project one" />
+      <a href="https://github.com/AhmadRifai19/Project-Halo-Sehat">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=AhmadRifai19&repo=Project-Halo-Sehat&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f0ff&text_color=ffffff&icon_color=ff2bd6" alt="project one" />
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/AhmadRifai19/project-two">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=AhmadRifai19&repo=project-two&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f0ff&text_color=ffffff&icon_color=ff2bd6" alt="project two" />
+      <a href="https://github.com/AhmadRifai19/Sistem_Pakar_Medis">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=AhmadRifai19&repo=Sistem_Pakar_Medis&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f0ff&text_color=ffffff&icon_color=ff2bd6" alt="project two" />
       </a>
     </td>
   </tr>
 </table>
- 
-> Replace `project-one` and `project-two` with your real repo names.
  
 ---
  
@@ -114,10 +112,8 @@ Examples: `html,css,js,ts,react,nodejs,mysql,docker,figma`
  
 <div align="center">
  
-<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-ff2bd6?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
-<a href="https://linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-00f0ff?style=for-the-badge&logo=linkedin&logoColor=black" alt="linkedin" /></a>
-<a href="https://instagram.com/your-handle"><img src="https://img.shields.io/badge/Instagram-7b2ff7?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram" /></a>
-<a href="https://your-website.com"><img src="https://img.shields.io/badge/Portfolio-00f0ff?style=for-the-badge&logo=vercel&logoColor=black" alt="portfolio" /></a>
+<a href="mailto:ahmadrifai19@gmail.com"><img src="https://img.shields.io/badge/Email-ff2bd6?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
+<a href="https://github.com/AhmadRifai19"><img src="https://img.shields.io/badge/GitHub-00f0ff?style=for-the-badge&logo=github&logoColor=black" alt="github" /></a>
  
 </div>
  
