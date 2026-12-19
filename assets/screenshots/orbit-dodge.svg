@@ -1,34 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="350" viewBox="0 0 500 350">
   <defs>
-    <linearGradient id="gl" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffb86b"/>
-      <stop offset="1" stop-color="#ffc47a"/>
+    <linearGradient id="bgb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0d18"/>
+      <stop offset="1" stop-color="#04050a"/>
     </linearGradient>
-    <radialGradient id="bh" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#7dd3fc"/>
-      <stop offset="0.3" stop-color="#5a9fd4"/>
-      <stop offset="1" stop-color="#0d1321"/>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffb86b"/>
+      <stop offset="0.25" stop-color="#ffc47a" stop-opacity="0.7"/>
+      <stop offset="0.55" stop-color="#7dd3fc" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <!-- background -->
-  <rect width="500" height="350" fill="#0a0d18"/>
-  <!-- event horizon -->
-  <circle cx="250" cy="175" r="68" fill="#0d1321"/>
-  <!-- accretion disc -->
-  <circle cx="250" cy="175" r="72" fill="url(#gl)"/>
-  <!-- lensing arc top -->
-  <path d="M230 150 A20 20 0 0 1 270 200" stroke="rgba(125,211,252,0.4)" stroke-width="2" fill="none"/>
-  <!-- orbit ring -->
-  <ellipse cx="250" cy="175" rx="130" ry="70" fill="none" stroke="rgba(169,123,255,0.2)" stroke-width="1"/>
-  <!-- player planet -->
-  <circle cx="250" cy="175" r="8" fill="#c084fc" opacity="0.9"/>
-  <!-- debris -->
-  <circle cx="320" cy="120" r="5" fill="#f8fafc"/>
-  <circle cx="380" cy="200" r="4" fill="#f8fafc"/>
-  <circle cx="350" cy="260" r="6" fill="#f8fafc"/>
-  <circle cx="200" cy="220" r="4" fill="#f8fafc"/>
-  <circle cx="120" cy="180" r="5" fill="#f8fafc"/>
-  <!-- title + tagline -->
-  <text x="250" y="330" text-anchor="middle" font-family="ui-monospace,'SF Mono',Monospace,sans-serif" font-size="14" fill="#94a3b8" letter-spacing="3">ORBIT DODGE</text>
-  <text x="250" y="350" text-anchor="middle" font-size="10" fill="#64748b">kendalikan planet, hindari pecahan</text>
+  <rect width="500" height="350" fill="url(#bgb)"/>
+  <!-- starfield -->
+  <g fill="#ffffff">
+    <circle cx="60" cy="50" r="1" opacity="0.4"/><circle cx="120" cy="120" r="0.7" opacity="0.3"/>
+    <circle cx="420" cy="70" r="1" opacity="0.35"/><circle cx="380" cy="180" r="0.6" opacity="0.3"/>
+    <circle cx="90" cy="260" r="0.9" opacity="0.4"/><circle cx="440" cy="300" r="0.8" opacity="0.3"/>
+    <circle cx="200" cy="40" r="0.7" opacity="0.3"/><circle cx="320" cy="320" r="0.9" opacity="0.35"/>
+  </g>
+  <!-- glow halo -->
+  <circle cx="250" cy="170" r="120" fill="url(#glow)"/>
+  <!-- rotating orbit with orbiting planet -->
+  <g>
+    <ellipse cx="250" cy="170" rx="135" ry="72" fill="none" stroke="#7dd3fc" stroke-width="1" stroke-dasharray="3 6" opacity="0.55"/>
+    <!-- orbiting planet (small purple) -->
+    <circle cx="385" cy="170" r="7" fill="#c084fc">
+      <animateTransform attributeName="transform" type="rotate" from="0 250 170" to="360 250 170" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;1;0.9" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <!-- second orbiting debris (white) on opposite phase -->
+  <g>
+    <circle cx="115" cy="170" r="4" fill="#f8fafc">
+      <animateTransform attributeName="transform" type="rotate" from="180 250 170" to="540 250 170" dur="10s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <!-- black hole: event horizon ring + dark core -->
+  <circle cx="250" cy="170" r="70" fill="none" stroke="#7dd3fc" stroke-width="2"/>
+  <circle cx="250" cy="170" r="68" fill="#000000"/>
+  <!-- accretion ring glow -->
+  <circle cx="250" cy="170" r="63" fill="none" stroke="#ffb86b" stroke-width="1.5" opacity="0.5"/>
+  <!-- lensing arc -->
+  <path d="M228 145 A24 24 0 0 1 272 195" stroke="rgba(125,211,252,0.5)" stroke-width="2" fill="none"/>
+  <!-- labels -->
+  <text x="250" y="312" text-anchor="middle" font-family="ui-monospace,'SF Mono',Monospace,sans-serif" font-size="13" letter-spacing="5" fill="#7dd3fc">ORBIT DODGE</text>
+  <text x="250" y="332" text-anchor="middle" font-family="ui-monospace,'SF Mono',Monospace,sans-serif" font-size="10" letter-spacing="2" fill="#8b91a2">dodge the debris · beat the void</text>
 </svg>
