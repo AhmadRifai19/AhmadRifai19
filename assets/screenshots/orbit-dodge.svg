@@ -74,11 +74,7 @@
 
   <!-- COMET 1: Gold / Yellow with particle trail -->
   <g>
-    <!-- trail dots (staggered delay for tail effect) -->
-    <circle cx="0" cy="0" r="5" fill="#fde047" opacity="0.25"><animateMotion dur="6s" begin="-1.65s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
-    <circle cx="0" cy="0" r="4" fill="#fde047" opacity="0.4"><animateMotion dur="6s" begin="-1.6s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
-    <circle cx="0" cy="0" r="3" fill="#fde047" opacity="0.6"><animateMotion dur="6s" begin="-1.55s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
-    <!-- head -->
+    <!-- head (fastest, most advanced) -->
     <circle cx="0" cy="0" r="7" fill="#fde047">
       <animateMotion dur="6s" begin="-1.5s" repeatCount="indefinite"
         path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
@@ -87,13 +83,14 @@
       <animateMotion dur="6s" begin="-1.5s" repeatCount="indefinite"
         path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
     </circle>
+    <!-- trail: staggered begins, each 0.05s later (more negative = falls behind) -->
+    <circle cx="0" cy="0" r="3" fill="#fde047" opacity="0.6"><animateMotion dur="6s" begin="-1.55s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
+    <circle cx="0" cy="0" r="4" fill="#fde047" opacity="0.4"><animateMotion dur="6s" begin="-1.6s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
+    <circle cx="0" cy="0" r="5" fill="#fde047" opacity="0.25"><animateMotion dur="6s" begin="-1.65s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
   </g>
 
   <!-- COMET 2: Cyan / Blue with particle trail -->
   <g>
-    <circle cx="0" cy="0" r="5" fill="#22d3ee" opacity="0.25"><animateMotion dur="6s" begin="-3.65s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
-    <circle cx="0" cy="0" r="4" fill="#22d3ee" opacity="0.4"><animateMotion dur="6s" begin="-3.6s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
-    <circle cx="0" cy="0" r="3" fill="#22d3ee" opacity="0.6"><animateMotion dur="6s" begin="-3.55s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
     <!-- head -->
     <circle cx="0" cy="0" r="7" fill="#22d3ee">
       <animateMotion dur="6s" begin="-3.5s" repeatCount="indefinite"
@@ -103,6 +100,10 @@
       <animateMotion dur="6s" begin="-3.5s" repeatCount="indefinite"
         path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
     </circle>
+    <!-- trail -->
+    <circle cx="0" cy="0" r="3" fill="#22d3ee" opacity="0.6"><animateMotion dur="6s" begin="-3.55s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
+    <circle cx="0" cy="0" r="4" fill="#22d3ee" opacity="0.4"><animateMotion dur="6s" begin="-3.6s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
+    <circle cx="0" cy="0" r="5" fill="#22d3ee" opacity="0.25"><animateMotion dur="6s" begin="-3.65s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
   </g>
 
   <!-- the black hole -->
