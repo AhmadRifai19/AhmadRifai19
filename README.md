@@ -47,7 +47,27 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
   </tr>
 </table>
 
-<p><em>Currently orbiting two systems: a medical expert system and a health backend.</em></p>
+</div>
+
+> **BIO** — Cyber enthusiast who loves building small things with big curiosity. Currently focused on learning **Java & Python**, exploring backend systems, and crafting playful experiments in the browser. Always orbiting something new.
+
+<div align="center">
+
+#### ◢ Tech stack
+
+| ⚙️ Languages | 🧰 Frameworks & Tools |
+| :-- | :-- |
+| Java · Python · Kotlin | Django · Flask |
+| HTML · CSS · JavaScript | Node.js · Git |
+| SQL | Figma · VS Code |
+
+#### ◢ Selected projects
+
+| Project | Stack | Description |
+| :-- | :-- | :-- |
+| **[Project-Halo-Sehat](https://github.com/AhmadRifai19/Project-Halo-Sehat)** | Kotlin | Health app for Android |
+| **[Sistem_Pakar_Medis](https://github.com/AhmadRifai19/Sistem_Pakar_Medis)** | HTML · Python | Medical expert system |
+| **[Orbit Dodge](https://ahmadrifai19.github.io/AhmadRifai19/)** | HTML · Canvas · JS | Browser arcade game |
 
 </div>
 
