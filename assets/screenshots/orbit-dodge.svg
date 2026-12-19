@@ -4,50 +4,59 @@
       <stop offset="0" stop-color="#0a0d18"/>
       <stop offset="1" stop-color="#04050a"/>
     </linearGradient>
+    <!-- outer warm glow around the hole -->
     <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
       <stop offset="0" stop-color="#ffb86b"/>
-      <stop offset="0.25" stop-color="#ffc47a" stop-opacity="0.7"/>
-      <stop offset="0.55" stop-color="#7dd3fc" stop-opacity="0.12"/>
+      <stop offset="0.35" stop-color="#ff9a4d" stop-opacity="0.55"/>
+      <stop offset="0.65" stop-color="#7dd3fc" stop-opacity="0.12"/>
       <stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
     </radialGradient>
+    <!-- the hole body itself: near-black with a faint rim -->
+    <radialGradient id="holeBody" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.55" stop-color="#000000"/>
+      <stop offset="0.8" stop-color="#0a0d18"/>
+      <stop offset="1" stop-color="#1a2233"/>
+    </radialGradient>
   </defs>
+
   <rect width="500" height="350" fill="url(#bgb)"/>
-  <!-- starfield -->
+
+  <!-- faint starfield -->
   <g fill="#ffffff">
-    <circle cx="60" cy="50" r="1" opacity="0.4"/><circle cx="120" cy="120" r="0.7" opacity="0.3"/>
-    <circle cx="420" cy="70" r="1" opacity="0.35"/><circle cx="380" cy="180" r="0.6" opacity="0.3"/>
-    <circle cx="90" cy="260" r="0.9" opacity="0.4"/><circle cx="440" cy="300" r="0.8" opacity="0.3"/>
-    <circle cx="200" cy="40" r="0.7" opacity="0.3"/><circle cx="320" cy="320" r="0.9" opacity="0.35"/>
+    <circle cx="60" cy="50" r="1" opacity="0.4"/>
+    <circle cx="120" cy="120" r="0.7" opacity="0.3"/>
+    <circle cx="420" cy="70" r="1" opacity="0.35"/>
+    <circle cx="380" cy="290" r="0.6" opacity="0.3"/>
+    <circle cx="90" cy="260" r="0.9" opacity="0.4"/>
+    <circle cx="440" cy="300" r="0.8" opacity="0.3"/>
+    <circle cx="200" cy="40" r="0.7" opacity="0.3"/>
+    <circle cx="320" cy="320" r="0.9" opacity="0.35"/>
   </g>
-  <!-- glow halo -->
-  <circle cx="250" cy="170" r="120" fill="url(#glow)"/>
-  <!-- dashed orbit ellipse -->
-  <ellipse cx="250" cy="170" rx="135" ry="72" fill="none" stroke="#7dd3fc" stroke-width="1" stroke-dasharray="3 6" opacity="0.55"/>
-  <!-- planet following the elliptical orbit (both clockwise so they share the same orbit direction) -->
+
+  <!-- soft glow halo behind the whole system -->
+  <circle cx="250" cy="170" r="130" fill="url(#glow)"/>
+
+  <!-- dashed orbit ellipse (the path both objects follow) -->
+  <ellipse cx="250" cy="170" rx="135" ry="72" fill="none" stroke="#7dd3fc" stroke-width="1" stroke-dasharray="3 6" opacity="0.45"/>
+
+  <!-- planet: moves ALONG the orbit using animateMotion with a matching path -->
   <circle cx="0" cy="0" r="7" fill="#c084fc">
     <animateMotion dur="6s" repeatCount="indefinite"
-      path="M 385 170 A 135 72 0 1 1 115 170 A 135 72 0 1 1 385 170"/>
-    <animate attributeName="opacity" values="0.9;1;0.9" dur="1.5s" repeatCount="indefinite"/>
+      path="M 115 170 A 135 72 0 1 1 385 170 A 135 72 0 1 1 115 170"/>
   </circle>
-  <!-- comet tail behind the planet, hugging the same orbit path -->
-  <path d="M 385 170 A 135 72 0 1 1 115 170 A 135 72 0 1 1 385 170" fill="none"
-    stroke="#c084fc" stroke-width="1.5" stroke-dasharray="18 280" stroke-dashoffset="0" opacity="0.5">
-    <animateMotion dur="6s" repeatCount="indefinite"
-      path="M 385 170 A 135 72 0 1 1 115 170 A 135 72 0 1 1 385 170"/>
-    <animate attributeName="stroke-dashoffset" values="0;-380" dur="6s" repeatCount="indefinite"/>
-  </path>
-  <!-- debris following the same ellipse, same clockwise direction, offset phase & slower -->
+
+  <!-- single debris dot, EXACT same path as planet (not reversed), half-cycle behind via begin -->
   <circle cx="0" cy="0" r="4" fill="#f8fafc">
-    <animateMotion dur="8s" begin="-3s" repeatCount="indefinite"
-      path="M 385 170 A 135 72 0 1 1 115 170 A 135 72 0 1 1 385 170"/>
+    <animateMotion dur="6s" begin="-3s" repeatCount="indefinite"
+      path="M 115 170 A 135 72 0 1 1 385 170 A 135 72 0 1 1 115 170"/>
   </circle>
-  <!-- black hole: event horizon ring + dark core -->
-  <circle cx="250" cy="170" r="70" fill="none" stroke="#7dd3fc" stroke-width="2"/>
-  <circle cx="250" cy="170" r="68" fill="#000000"/>
-  <!-- accretion ring glow -->
-  <circle cx="250" cy="170" r="63" fill="none" stroke="#ffb86b" stroke-width="1.5" opacity="0.5"/>
-  <!-- lensing arc -->
-  <path d="M228 145 A24 24 0 0 1 272 195" stroke="rgba(125,211,252,0.5)" stroke-width="2" fill="none"/>
+
+  <!-- the black hole: soft accretion glow + solid dark body + cold event-horizon rim -->
+  <circle cx="250" cy="170" r="58" fill="#000"/>
+  <circle cx="250" cy="170" r="54" fill="none" stroke="#ff9a4d" stroke-width="2.5" opacity="0.75"/>
+  <circle cx="250" cy="170" r="57" fill="none" stroke="#ffb86b" stroke-width="1" opacity="0.5"/>
+  <circle cx="250" cy="170" r="51" fill="none" stroke="#7dd3fc" stroke-width="1" opacity="0.4"/>
+
   <!-- labels -->
   <text x="250" y="312" text-anchor="middle" font-family="ui-monospace,'SF Mono',Monospace,sans-serif" font-size="13" letter-spacing="5" fill="#7dd3fc">ORBIT DODGE</text>
   <text x="250" y="332" text-anchor="middle" font-family="ui-monospace,'SF Mono',Monospace,sans-serif" font-size="10" letter-spacing="2" fill="#8b91a2">dodge the debris · beat the void</text>
