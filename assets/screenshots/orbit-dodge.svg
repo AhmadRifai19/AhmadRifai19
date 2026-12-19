@@ -23,16 +23,23 @@
   <circle cx="250" cy="170" r="120" fill="url(#glow)"/>
   <!-- dashed orbit ellipse -->
   <ellipse cx="250" cy="170" rx="135" ry="72" fill="none" stroke="#7dd3fc" stroke-width="1" stroke-dasharray="3 6" opacity="0.55"/>
-  <!-- planet following the elliptical orbit (animateMotion, not rotate) -->
+  <!-- planet following the elliptical orbit (both clockwise so they share the same orbit direction) -->
   <circle cx="0" cy="0" r="7" fill="#c084fc">
     <animateMotion dur="6s" repeatCount="indefinite"
       path="M 385 170 A 135 72 0 1 1 115 170 A 135 72 0 1 1 385 170"/>
     <animate attributeName="opacity" values="0.9;1;0.9" dur="1.5s" repeatCount="indefinite"/>
   </circle>
-  <!-- debris following the same ellipse, opposite phase & slower -->
+  <!-- comet tail behind the planet, hugging the same orbit path -->
+  <path d="M 385 170 A 135 72 0 1 1 115 170 A 135 72 0 1 1 385 170" fill="none"
+    stroke="#c084fc" stroke-width="1.5" stroke-dasharray="18 280" stroke-dashoffset="0" opacity="0.5">
+    <animateMotion dur="6s" repeatCount="indefinite"
+      path="M 385 170 A 135 72 0 1 1 115 170 A 135 72 0 1 1 385 170"/>
+    <animate attributeName="stroke-dashoffset" values="0;-380" dur="6s" repeatCount="indefinite"/>
+  </path>
+  <!-- debris following the same ellipse, same clockwise direction, offset phase & slower -->
   <circle cx="0" cy="0" r="4" fill="#f8fafc">
-    <animateMotion dur="10s" repeatCount="indefinite"
-      path="M 115 170 A 135 72 0 1 0 385 170 A 135 72 0 1 0 115 170"/>
+    <animateMotion dur="8s" begin="-3s" repeatCount="indefinite"
+      path="M 385 170 A 135 72 0 1 1 115 170 A 135 72 0 1 1 385 170"/>
   </circle>
   <!-- black hole: event horizon ring + dark core -->
   <circle cx="250" cy="170" r="70" fill="none" stroke="#7dd3fc" stroke-width="2"/>
