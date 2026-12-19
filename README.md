@@ -25,20 +25,31 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
 #### ◢ Operator profile
 
 <div align="center">
-  <img src="./assets/profile-frame.svg" alt="Animated Operator Profile Scan" width="400">
+
+<img src="./assets/profile-frame.svg" alt="Operator Profile Scan" width="320">
+
+<table>
+  <tr>
+    <td width="250"><b>OPERATOR</b></td>
+    <td width="250"><code>SHAMMAD</code></td>
+  </tr>
+  <tr>
+    <td width="250"><b>ROLE</b></td>
+    <td width="250">Cyber Enthusiast · Student</td>
+  </tr>
+  <tr>
+    <td width="250"><b>LOCATION</b></td>
+    <td width="250">Politeknik Negeri Madiun</td>
+  </tr>
+  <tr>
+    <td width="250"><b>STATUS</b></td>
+    <td width="250">🟢 ONLINE & ACTIVE</td>
+  </tr>
+</table>
+
+<p><em>Currently orbiting two systems: a medical expert system and a health backend.</em></p>
+
 </div>
-
-<details>
-<summary style="cursor: pointer; font-family: monospace; color: #00f0ff;">▸ TAP TO REVEAL OPERATOR STATUS</summary>
-
-| **STATUS** | **DETAILS** |
-| :-- | :-- |
-| **OPERATOR** | `SHAMMAD` |
-| **ROLE** | Cyber Enthusiast · Student |
-| **LOCATION** | Politeknik Negeri Madiun |
-| **STATUS** | 🟢 ONLINE & ACTIVE |
-
-</details>
 
 ---
 
