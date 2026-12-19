@@ -61,6 +61,21 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
 - **[Sistem_Pakar_Medis](https://github.com/AhmadRifai19/Sistem_Pakar_Medis)** · *Medical expert system*
 - **[Orbit Dodge](https://ahmadrifai19.github.io/AhmadRifai19/)** · *Browser arcade game*
 
+#### ◢ Operator metrics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AhmadRifai19&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0d18" alt="AhmadRifai19's GitHub stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadRifai19&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0d18" alt="Top Languages" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=AhmadRifai19&theme=tokyonight&hide_border=true&background=0a0d18" alt="GitHub Streak" width="98%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=AhmadRifai19&theme=tokyonight&no-frame=true&margin-w=15&column=4" alt="GitHub Trophies" width="98%" />
+</p>
+
 </div>
 
 ---
