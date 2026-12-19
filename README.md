@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/orbital-hero-dark.svg">
-    <img alt="Ahmad Rifai — Cyber Enthusiast · Building things in the neon grid" src="./assets/orbital-hero-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/orbital-hero-dark.svg?v=3">
+    <img alt="Ahmad Rifai — Cyber Enthusiast · Building things in the neon grid" src="./assets/orbital-hero-light.svg?v=3" width="100%">
   </picture>
 </p>
 
