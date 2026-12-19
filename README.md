@@ -65,8 +65,8 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
 <p align="center">
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/orbit-end-dark.svg">
-    <img alt="End of transmission. See you on the other side." src="./assets/orbit-end-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/orbit-end-dark.svg?v=15">
+    <img alt="End of transmission. See you on the other side." src="./assets/orbit-end-light.svg?v=15" width="100%">
   </picture>
 
 </p>
