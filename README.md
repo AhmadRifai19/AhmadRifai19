@@ -51,7 +51,7 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
 <div align="center">
 
   <a href="https://ahmadrifai19.github.io/AhmadRifai19/">
-    <img src="./assets/screenshots/orbit-dodge.svg" alt="Orbit Dodge — dodge debris around a black hole" width="500">
+    <img src="./assets/screenshots/orbit-dodge.svg?v=16" alt="Orbit Dodge — dodge debris around a black hole" width="100%">
   </a>
 
   <br>
