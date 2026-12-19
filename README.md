@@ -61,21 +61,6 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
 - **[Sistem_Pakar_Medis](https://github.com/AhmadRifai19/Sistem_Pakar_Medis)** · *Medical expert system*
 - **[Orbit Dodge](https://ahmadrifai19.github.io/AhmadRifai19/)** · *Browser arcade game*
 
-#### ◢ Operator metrics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AhmadRifai19&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0d18" alt="AhmadRifai19's GitHub stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadRifai19&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0d18" alt="Top Languages" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=AhmadRifai19&theme=tokyonight&hide_border=true&background=0a0d18" alt="GitHub Streak" width="98%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AhmadRifai19&theme=tokyonight&no-frame=true&margin-w=15&column=4" alt="GitHub Trophies" width="98%" />
-</p>
-
 </div>
 
 ---
@@ -92,9 +77,17 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
 <div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/orbit-telemetry-dark.svg">
-  <img alt="Mission telemetry: 1 year on GitHub, 1234 contributions, 89 active days, longest streak 12 days" src="./assets/orbit-telemetry-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/orbit-telemetry-dark.svg?v=15">
+  <img alt="Mission telemetry: 1 year on GitHub, 1234 contributions, 89 active days, longest streak 12 days" src="./assets/orbit-telemetry-light.svg?v=15" width="100%">
 </picture>
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=AhmadRifai19&theme=tokyonight&hide_border=true&background=0a0d18" alt="GitHub Streak" width="98%" />
+<br>
+<img src="https://github-profile-trophy.vercel.app/?username=AhmadRifai19&theme=tokyonight&no-frame=true&margin-w=15&column=4" alt="GitHub Trophies" width="98%" />
 
 </div>
 
