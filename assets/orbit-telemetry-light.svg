@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
 <defs>
   <linearGradient id="tbg" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#f6f4ee"/>
     <stop offset="1" stop-color="#e9e5da"/>
   </linearGradient>
 </defs>
-<rect x="0.5" y="0.5" width="1199" height="459" rx="12" fill="url(#tbg)" stroke="#d3d6db"/>
+<rect x="0.5" y="0.5" width="1199" height="519" rx="12" fill="url(#tbg)" stroke="#d3d6db"/>
 
 <text x="40" y="48" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" letter-spacing="4" fill="#0b5cad">MISSION TELEMETRY</text>
 <text x="1160" y="48" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#5b6170">HORIZON I · @AHMADRIFAI19</text>
@@ -55,5 +55,5 @@
 <text x="852" y="400" font-family="'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-weight="200" font-size="40" fill="#15171e">0</text>
 <text x="852" y="420" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#0b5cad">FOLLOWERS</text>
 </g>
-<text x="470" y="404" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2.5" fill="#5b6170">SPECTRAL COMPOSITION</text><rect x="470" y="416" width="207" height="14" fill="#0b5cad" opacity="1"/><text x="470" y="446" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1" fill="#5b6170">PYTHON 30%</text><rect x="680" y="416" width="207" height="14" fill="#0b5cad" opacity="0.72"/><text x="680" y="446" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1" fill="#5b6170">HTML 30%</text><rect x="890" y="416" width="102" height="14" fill="#0b5cad" opacity="0.52"/><text x="890" y="446" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1" fill="#5b6170">KOTLIN 15%</text><rect x="995" y="416" width="88" height="14" fill="#0b5cad" opacity="0.38"/><rect x="1086" y="416" width="53" height="14" fill="#0b5cad" opacity="0.26"/><rect x="1142" y="416" width="25" height="14" fill="#0b5cad" opacity="0.16"/>
+<text x="40" y="464" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2.5" fill="#5b6170">SPECTRAL COMPOSITION</text><rect x="40" y="476" width="333" height="14" fill="#0b5cad" opacity="1"/><text x="40" y="506" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1" fill="#5b6170">PYTHON 30%</text><rect x="376" y="476" width="333" height="14" fill="#0b5cad" opacity="0.72"/><text x="376" y="506" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1" fill="#5b6170">HTML 30%</text><rect x="712" y="476" width="165" height="14" fill="#0b5cad" opacity="0.52"/><text x="712" y="506" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1" fill="#5b6170">KOTLIN 15%</text><rect x="880" y="476" width="142.6" height="14" fill="#0b5cad" opacity="0.38"/><text x="880" y="506" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1" fill="#5b6170">CSS 13%</text><rect x="1025.6" y="476" width="86.6" height="14" fill="#0b5cad" opacity="0.26"/><rect x="1115.2" y="476" width="41.8" height="14" fill="#0b5cad" opacity="0.16"/>
 </svg>
