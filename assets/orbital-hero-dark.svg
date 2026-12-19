@@ -21,8 +21,8 @@
       <path d="M 280 250 A 320 92 0 0 1 920 250"/>
       <path d="M 180 250 A 420 120 0 0 1 1020 250"/>
       <path d="M 80 250 A 520 148 0 0 1 1120 250"/>
-      <path d="M -40 250 A 640 180 0 0 1 1240 250"/>
-      <path d="M 60 250 A 540 190 0 0 1 1140 250"/>
+      <path d="M 40 250 A 560 170 0 0 1 1160 250"/>
+      <path d="M 0 250 A 600 190 0 0 1 1200 250"/>
     </g>
   
 
@@ -40,26 +40,26 @@
     
       <g>
         <!-- glow & planet body -->
-        <circle cx="286.2" cy="93.1" r="6" fill="#3178c6" opacity="0.3" filter="url(#blur8)"/>
-        <circle cx="286.2" cy="93.1" r="3.5" fill="#3178c6"/>
-        <circle cx="286.2" cy="93.1" r="1.5" fill="#ffffff" opacity="0.9"/>
+        <circle cx="325.5" cy="101.8" r="6" fill="#3178c6" opacity="0.3" filter="url(#blur8)"/>
+        <circle cx="325.5" cy="101.8" r="3.5" fill="#3178c6"/>
+        <circle cx="325.5" cy="101.8" r="1.5" fill="#ffffff" opacity="0.9"/>
         <!-- orbit node pointer line -->
-        <line x1="286.2" y1="93.1" x2="272.2" y2="93.1" stroke="#3178c6" stroke-width="0.7" opacity="0.5"/>
+        <line x1="325.5" y1="101.8" x2="311.5" y2="101.8" stroke="#3178c6" stroke-width="0.7" opacity="0.5"/>
         <!-- repo label -->
-        <text x="272.2" y="93.1" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#f5f3ee">Quick-Start-Kit</text>
-        <text x="272.2" y="106.1" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8" fill="#8b91a2">REPO // TS</text>
+        <text x="311.5" y="101.8" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#f5f3ee">Quick-Start-Kit</text>
+        <text x="311.5" y="114.8" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8" fill="#8b91a2">REPO // TS</text>
       </g>
     
       <g>
         <!-- glow & planet body -->
-        <circle cx="804.1" cy="74.1" r="6" fill="#e34c26" opacity="0.3" filter="url(#blur8)"/>
-        <circle cx="804.1" cy="74.1" r="3.5" fill="#e34c26"/>
-        <circle cx="804.1" cy="74.1" r="1.5" fill="#ffffff" opacity="0.9"/>
+        <circle cx="826.8" cy="74.1" r="6" fill="#e34c26" opacity="0.3" filter="url(#blur8)"/>
+        <circle cx="826.8" cy="74.1" r="3.5" fill="#e34c26"/>
+        <circle cx="826.8" cy="74.1" r="1.5" fill="#ffffff" opacity="0.9"/>
         <!-- orbit node pointer line -->
-        <line x1="804.1" y1="74.1" x2="790.1" y2="74.1" stroke="#e34c26" stroke-width="0.7" opacity="0.5"/>
+        <line x1="826.8" y1="74.1" x2="812.8" y2="74.1" stroke="#e34c26" stroke-width="0.7" opacity="0.5"/>
         <!-- repo label -->
-        <text x="790.1" y="74.1" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#f5f3ee">Code-Snippets</text>
-        <text x="790.1" y="87.1" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8" fill="#8b91a2">REPO // CSS</text>
+        <text x="812.8" y="74.1" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#f5f3ee">Code-Snippets</text>
+        <text x="812.8" y="87.1" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8" fill="#8b91a2">REPO // CSS</text>
       </g>
     
 
@@ -81,8 +81,8 @@
       <path d="M 280 250 A 320 92 0 0 0 920 250" opacity="0.55"/>
       <path d="M 180 250 A 420 120 0 0 0 1020 250" opacity="0.4"/>
       <path d="M 80 250 A 520 148 0 0 0 1120 250" opacity="0.35"/>
-      <path d="M -40 250 A 640 180 0 0 0 1240 250" opacity="0.35"/>
-      <path d="M 60 250 A 540 190 0 0 0 1140 250" opacity="0.22"/>
+      <path d="M 40 250 A 560 170 0 0 0 1160 250" opacity="0.35"/>
+      <path d="M 0 250 A 600 190 0 0 0 1200 250" opacity="0.22"/>
     </g>
   
 
