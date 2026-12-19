@@ -25,22 +25,6 @@
       <stop offset="0" stop-color="#7dd3fc" stop-opacity="0.8"/>
       <stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
     </radialGradient>
-    <!-- Long vivid comet tails -->
-    <linearGradient id="tailGold" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#fde047" stop-opacity="1"/>
-      <stop offset="0.4" stop-color="#fbbf24" stop-opacity="0.7"/>
-      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="tailCyan" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="1"/>
-      <stop offset="0.4" stop-color="#38bdf8" stop-opacity="0.7"/>
-      <stop offset="1" stop-color="#0284c7" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="tailMagenta" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#f43f5e" stop-opacity="1"/>
-      <stop offset="0.4" stop-color="#fb7185" stop-opacity="0.7"/>
-      <stop offset="1" stop-color="#e11d48" stop-opacity="0"/>
-    </linearGradient>
   </defs>
 
   <rect width="1200" height="400" fill="url(#bgb)"/>
@@ -57,7 +41,7 @@
     <circle cx="960" cy="350" r="0.8" fill="#7c4a1c" opacity="0.5"/>
   </g>
 
-  <!-- ambient background particles (tiny) -->
+  <!-- ambient background particles -->
   <g>
     <circle cx="0" cy="80" r="1.5" fill="url(#ptCool)">
       <animateMotion dur="42s" repeatCount="indefinite" path="M 0 80 L 1200 80"/>
@@ -88,33 +72,34 @@
       path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
   </circle>
 
-  <!-- BIG COMET 1: Gold / Yellow (Large head + long glowing tail) -->
+  <!-- COMET 1: Gold / Yellow with particle trail -->
   <g>
-    <path d="M 0 0 L -70 -12 Q -30 -3 0 0" fill="url(#tailGold)">
-      <animateMotion dur="6s" begin="-1.5s" repeatCount="indefinite" rotate="auto"
-        path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
-    </path>
-    <circle cx="0" cy="0" r="8" fill="#fde047">
+    <!-- trail dots (staggered delay for tail effect) -->
+    <circle cx="0" cy="0" r="5" fill="#fde047" opacity="0.25"><animateMotion dur="6s" begin="-1.65s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
+    <circle cx="0" cy="0" r="4" fill="#fde047" opacity="0.4"><animateMotion dur="6s" begin="-1.6s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
+    <circle cx="0" cy="0" r="3" fill="#fde047" opacity="0.6"><animateMotion dur="6s" begin="-1.55s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
+    <!-- head -->
+    <circle cx="0" cy="0" r="7" fill="#fde047">
       <animateMotion dur="6s" begin="-1.5s" repeatCount="indefinite"
         path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
     </circle>
-    <circle cx="0" cy="0" r="3" fill="#ffffff">
+    <circle cx="0" cy="0" r="2.5" fill="#ffffff">
       <animateMotion dur="6s" begin="-1.5s" repeatCount="indefinite"
         path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
     </circle>
   </g>
 
-  <!-- BIG COMET 2: Cyan / Blue -->
+  <!-- COMET 2: Cyan / Blue with particle trail -->
   <g>
-    <path d="M 0 0 L -70 -12 Q -30 -3 0 0" fill="url(#tailCyan)">
-      <animateMotion dur="6s" begin="-3.5s" repeatCount="indefinite" rotate="auto"
-        path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
-    </path>
-    <circle cx="0" cy="0" r="8" fill="#22d3ee">
+    <circle cx="0" cy="0" r="5" fill="#22d3ee" opacity="0.25"><animateMotion dur="6s" begin="-3.65s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
+    <circle cx="0" cy="0" r="4" fill="#22d3ee" opacity="0.4"><animateMotion dur="6s" begin="-3.6s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
+    <circle cx="0" cy="0" r="3" fill="#22d3ee" opacity="0.6"><animateMotion dur="6s" begin="-3.55s" repeatCount="indefinite" path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/></circle>
+    <!-- head -->
+    <circle cx="0" cy="0" r="7" fill="#22d3ee">
       <animateMotion dur="6s" begin="-3.5s" repeatCount="indefinite"
         path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
     </circle>
-    <circle cx="0" cy="0" r="3" fill="#ffffff">
+    <circle cx="0" cy="0" r="2.5" fill="#ffffff">
       <animateMotion dur="6s" begin="-3.5s" repeatCount="indefinite"
         path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
     </circle>
