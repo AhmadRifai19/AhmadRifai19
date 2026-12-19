@@ -34,28 +34,28 @@
   </g>
 
   <!-- soft glow halo behind the whole system -->
-  <circle cx="250" cy="170" r="130" fill="url(#glow)"/>
+  <circle cx="250" cy="150" r="120" fill="url(#glow)"/>
 
   <!-- dashed orbit ellipse (the path both objects follow) -->
-  <ellipse cx="250" cy="170" rx="135" ry="72" fill="none" stroke="#7dd3fc" stroke-width="1" stroke-dasharray="3 6" opacity="0.45"/>
+  <ellipse cx="250" cy="150" rx="135" ry="95" fill="none" stroke="#7dd3fc" stroke-width="1" stroke-dasharray="3 6" opacity="0.45"/>
 
   <!-- planet: moves ALONG the orbit using animateMotion with a matching path -->
   <circle cx="0" cy="0" r="7" fill="#c084fc">
     <animateMotion dur="6s" repeatCount="indefinite"
-      path="M 115 170 A 135 72 0 1 1 385 170 A 135 72 0 1 1 115 170"/>
+      path="M 115 150 A 135 95 0 1 1 385 150 A 135 95 0 1 1 115 150"/>
   </circle>
 
   <!-- single debris dot, EXACT same path as planet (not reversed), half-cycle behind via begin -->
   <circle cx="0" cy="0" r="4" fill="#f8fafc">
     <animateMotion dur="6s" begin="-3s" repeatCount="indefinite"
-      path="M 115 170 A 135 72 0 1 1 385 170 A 135 72 0 1 1 115 170"/>
+      path="M 115 150 A 135 95 0 1 1 385 150 A 135 95 0 1 1 115 150"/>
   </circle>
 
   <!-- the black hole: soft accretion glow + solid dark body + cold event-horizon rim -->
-  <circle cx="250" cy="170" r="58" fill="#000"/>
-  <circle cx="250" cy="170" r="54" fill="none" stroke="#ff9a4d" stroke-width="2.5" opacity="0.75"/>
-  <circle cx="250" cy="170" r="57" fill="none" stroke="#ffb86b" stroke-width="1" opacity="0.5"/>
-  <circle cx="250" cy="170" r="51" fill="none" stroke="#7dd3fc" stroke-width="1" opacity="0.4"/>
+  <circle cx="250" cy="150" r="40" fill="#000"/>
+  <circle cx="250" cy="150" r="38" fill="none" stroke="#ff9a4d" stroke-width="2.5" opacity="0.75"/>
+  <circle cx="250" cy="150" r="40" fill="none" stroke="#ffb86b" stroke-width="1" opacity="0.5"/>
+  <circle cx="250" cy="150" r="35" fill="none" stroke="#7dd3fc" stroke-width="1" opacity="0.4"/>
 
   <!-- labels -->
   <text x="250" y="312" text-anchor="middle" font-family="ui-monospace,'SF Mono',Monospace,sans-serif" font-size="13" letter-spacing="5" fill="#7dd3fc">ORBIT DODGE</text>
