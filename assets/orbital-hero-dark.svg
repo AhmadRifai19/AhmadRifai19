@@ -22,7 +22,7 @@
       <path d="M 180 250 A 420 120 0 0 1 1020 250"/>
       <path d="M 80 250 A 520 148 0 0 1 1120 250"/>
       <path d="M -40 250 A 640 180 0 0 1 1240 250"/>
-      <path d="M -160 250 A 760 215 0 0 1 1360 250"/>
+      <path d="M 60 250 A 540 190 0 0 1 1140 250"/>
     </g>
   
 
@@ -52,14 +52,14 @@
     
       <g>
         <!-- glow & planet body -->
-        <circle cx="887.3" cy="50.9" r="6" fill="#e34c26" opacity="0.3" filter="url(#blur8)"/>
-        <circle cx="887.3" cy="50.9" r="3.5" fill="#e34c26"/>
-        <circle cx="887.3" cy="50.9" r="1.5" fill="#ffffff" opacity="0.9"/>
+        <circle cx="804.1" cy="74.1" r="6" fill="#e34c26" opacity="0.3" filter="url(#blur8)"/>
+        <circle cx="804.1" cy="74.1" r="3.5" fill="#e34c26"/>
+        <circle cx="804.1" cy="74.1" r="1.5" fill="#ffffff" opacity="0.9"/>
         <!-- orbit node pointer line -->
-        <line x1="887.3" y1="50.9" x2="873.3" y2="50.9" stroke="#e34c26" stroke-width="0.7" opacity="0.5"/>
+        <line x1="804.1" y1="74.1" x2="790.1" y2="74.1" stroke="#e34c26" stroke-width="0.7" opacity="0.5"/>
         <!-- repo label -->
-        <text x="873.3" y="50.9" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#f5f3ee">Code-Snippets</text>
-        <text x="873.3" y="63.9" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8" fill="#8b91a2">REPO // CSS</text>
+        <text x="790.1" y="74.1" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#f5f3ee">Code-Snippets</text>
+        <text x="790.1" y="87.1" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8" fill="#8b91a2">REPO // CSS</text>
       </g>
     
 
@@ -82,7 +82,7 @@
       <path d="M 180 250 A 420 120 0 0 0 1020 250" opacity="0.4"/>
       <path d="M 80 250 A 520 148 0 0 0 1120 250" opacity="0.35"/>
       <path d="M -40 250 A 640 180 0 0 0 1240 250" opacity="0.35"/>
-      <path d="M -160 250 A 760 215 0 0 0 1360 250" opacity="0.22"/>
+      <path d="M 60 250 A 540 190 0 0 0 1140 250" opacity="0.22"/>
     </g>
   
 
