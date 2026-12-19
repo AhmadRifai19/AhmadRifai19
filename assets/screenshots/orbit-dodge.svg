@@ -21,21 +21,19 @@
   </g>
   <!-- glow halo -->
   <circle cx="250" cy="170" r="120" fill="url(#glow)"/>
-  <!-- rotating orbit with orbiting planet -->
-  <g>
-    <ellipse cx="250" cy="170" rx="135" ry="72" fill="none" stroke="#7dd3fc" stroke-width="1" stroke-dasharray="3 6" opacity="0.55"/>
-    <!-- orbiting planet (small purple) -->
-    <circle cx="385" cy="170" r="7" fill="#c084fc">
-      <animateTransform attributeName="transform" type="rotate" from="0 250 170" to="360 250 170" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.9;1;0.9" dur="1.5s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-  <!-- second orbiting debris (white) on opposite phase -->
-  <g>
-    <circle cx="115" cy="170" r="4" fill="#f8fafc">
-      <animateTransform attributeName="transform" type="rotate" from="180 250 170" to="540 250 170" dur="10s" repeatCount="indefinite"/>
-    </circle>
-  </g>
+  <!-- dashed orbit ellipse -->
+  <ellipse cx="250" cy="170" rx="135" ry="72" fill="none" stroke="#7dd3fc" stroke-width="1" stroke-dasharray="3 6" opacity="0.55"/>
+  <!-- planet following the elliptical orbit (animateMotion, not rotate) -->
+  <circle cx="0" cy="0" r="7" fill="#c084fc">
+    <animateMotion dur="6s" repeatCount="indefinite"
+      path="M 385 170 A 135 72 0 1 1 115 170 A 135 72 0 1 1 385 170"/>
+    <animate attributeName="opacity" values="0.9;1;0.9" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <!-- debris following the same ellipse, opposite phase & slower -->
+  <circle cx="0" cy="0" r="4" fill="#f8fafc">
+    <animateMotion dur="10s" repeatCount="indefinite"
+      path="M 115 170 A 135 72 0 1 0 385 170 A 135 72 0 1 0 115 170"/>
+  </circle>
   <!-- black hole: event horizon ring + dark core -->
   <circle cx="250" cy="170" r="70" fill="none" stroke="#7dd3fc" stroke-width="2"/>
   <circle cx="250" cy="170" r="68" fill="#000000"/>
