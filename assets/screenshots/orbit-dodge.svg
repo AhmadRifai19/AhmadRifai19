@@ -1,15 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
   <defs>
+    <!-- base: same deep-space gradient as hero / telemetry / end banner -->
     <linearGradient id="bgb" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0a0d18"/>
       <stop offset="1" stop-color="#04050a"/>
     </linearGradient>
+    <!-- subtle neon grid, fades toward top -->
+    <linearGradient id="gridFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dd3fc" stop-opacity="0"/>
+      <stop offset="1" stop-color="#7dd3fc" stop-opacity="0.11"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#7dd3fc" stroke-width="0.5" opacity="0.5"/>
+    </pattern>
+    <!-- outer warm glow around the hole -->
     <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
       <stop offset="0" stop-color="#ffb86b"/>
       <stop offset="0.35" stop-color="#ff9a4d" stop-opacity="0.55"/>
       <stop offset="0.65" stop-color="#7dd3fc" stop-opacity="0.12"/>
       <stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
     </radialGradient>
+    <!-- soft particle fill -->
     <radialGradient id="ptWarm" cx="0.5" cy="0.5" r="0.5">
       <stop offset="0" stop-color="#ffb86b" stop-opacity="0.9"/>
       <stop offset="1" stop-color="#ffb86b" stop-opacity="0"/>
@@ -21,21 +32,26 @@
   </defs>
 
   <rect width="1200" height="400" fill="url(#bgb)"/>
+  <!-- neon grid floor, fading upward -->
+  <rect x="0" y="120" width="1200" height="280" fill="url(#grid)"/>
+  <rect x="0" y="120" width="1200" height="280" fill="url(#gridFade)"/>
 
-  <!-- faint starfield -->
-  <g fill="#ffffff">
-    <circle cx="60" cy="60" r="1" opacity="0.4"/>
-    <circle cx="180" cy="140" r="0.7" opacity="0.3"/>
-    <circle cx="1120" cy="80" r="1" opacity="0.35"/>
-    <circle cx="1020" cy="330" r="0.6" opacity="0.3"/>
-    <circle cx="220" cy="300" r="0.9" opacity="0.4"/>
-    <circle cx="960" cy="350" r="0.8" opacity="0.3"/>
-    <circle cx="460" cy="50" r="0.7" opacity="0.3"/>
-    <circle cx="780" cy="360" r="0.9" opacity="0.35"/>
-    <circle cx="300" cy="90" r="0.8" opacity="0.3"/>
-    <circle cx="860" cy="60" r="0.6" opacity="0.25"/>
-    <circle cx="140" cy="360" r="0.7" opacity="0.3"/>
-    <circle cx="1060" cy="200" r="0.9" opacity="0.35"/>
+  <!-- starfield: warm tones to match the hero -->
+  <g>
+    <circle cx="60" cy="60" r="1" fill="#e0954a" opacity="0.5"/>
+    <circle cx="180" cy="140" r="0.7" fill="#ffe4b0" opacity="0.4"/>
+    <circle cx="1120" cy="80" r="1" fill="#e0954a" opacity="0.45"/>
+    <circle cx="1020" cy="330" r="0.6" fill="#7c4a1c" opacity="0.5"/>
+    <circle cx="220" cy="300" r="0.9" fill="#ffe4b0" opacity="0.5"/>
+    <circle cx="960" cy="350" r="0.8" fill="#7c4a1c" opacity="0.5"/>
+    <circle cx="460" cy="50" r="0.7" fill="#ffe4b0" opacity="0.4"/>
+    <circle cx="780" cy="360" r="0.9" fill="#e0954a" opacity="0.5"/>
+    <circle cx="300" cy="90" r="0.8" fill="#7c4a1c" opacity="0.5"/>
+    <circle cx="860" cy="60" r="0.6" fill="#ffe4b0" opacity="0.35"/>
+    <circle cx="140" cy="360" r="0.7" fill="#e0954a" opacity="0.45"/>
+    <circle cx="1060" cy="200" r="0.9" fill="#ffe4b0" opacity="0.5"/>
+    <circle cx="420" cy="180" r="0.7" fill="#7c4a1c" opacity="0.4"/>
+    <circle cx="950" cy="250" r="0.8" fill="#e0954a" opacity="0.45"/>
   </g>
 
   <!-- ambient particles drifting across the whole width, slow parallax -->
