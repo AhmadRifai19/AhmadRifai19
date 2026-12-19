@@ -28,12 +28,6 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
 
 <img src="./assets/profile-frame.svg" alt="Operator Profile Scan" width="320">
 
-#### ◢ Operator profile
-
-<div align="center">
-
-<img src="./assets/profile-frame.svg" alt="Operator Profile Scan" width="320">
-
 <p>
   <strong>OPERATOR</strong> — <code>SHAMMAD</code><br>
   <strong>ROLE</strong> — Cyber Enthusiast · Student<br>
@@ -101,20 +95,24 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
     <img src="./assets/screenshots/orbit-dodge.svg?v=25" alt="Orbit Dodge — dodge debris around a black hole" width="100%">
   </a>
 
-  <br>
+  <p><em>Pilot your ship through an intense asteroid field orbiting a supermassive black hole. Dodge debris, survive the void, and beat your high score!</em></p>
 
-  <p><b>ORBIT DODGE</b> — Kendalikan planet kecil mengorbit di sekitar lubang hitam. Hindari pecahan debris yang mendekat. Skor tinggi disimpan di browsermu.</p>
-
-  <a href="https://ahmadrifai19.github.io/AhmadRifai19/" class="btn" style="display:inline-block;margin-top:12px;padding:10px 20px;font-family:ui-monospace,sans-serif;background:#7dd3fc;color:#04050a;border-radius:4px;letter-spacing:2px;text-transform:uppercase;">▶ MAIN GAME</a>
+  <p>
+    <a href="https://ahmadrifai19.github.io/AhmadRifai19/">
+      <img src="https://img.shields.io/badge/▶_LAUNCH_ARCADE-00f0ff?style=for-the-badge&logo=html5&logoColor=black" alt="Launch Game">
+    </a>
+    <a href="https://github.com/AhmadRifai19/AhmadRifai19/blob/main/docs/index.html">
+      <img src="https://img.shields.io/badge/SOURCE_CODE-1f2937?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
+    </a>
+  </p>
 
 </div>
 
+---
+
 <p align="center">
-
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/orbit-end-dark.svg?v=15">
-    <img alt="End of transmission. See you on the other side." src="./assets/orbit-end-light.svg?v=15" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/orbit-end-dark.svg">
+    <img alt="End banner" src="./assets/orbit-end-light.svg" width="100%">
   </picture>
-
 </p>
-
