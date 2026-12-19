@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="350" viewBox="0 0 500 350">
+  <defs>
+    <linearGradient id="gl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb86b"/>
+      <stop offset="1" stop-color="#ffc47a"/>
+    </linearGradient>
+    <radialGradient id="bh" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="0.3" stop-color="#5a9fd4"/>
+      <stop offset="1" stop-color="#0d1321"/>
+    </radialGradient>
+  </defs>
+  <!-- background -->
+  <rect width="500" height="350" fill="#0a0d18"/>
+  <!-- event horizon -->
+  <circle cx="250" cy="175" r="68" fill="#0d1321"/>
+  <!-- accretion disc -->
+  <circle cx="250" cy="175" r="72" fill="url(#gl)"/>
+  <!-- lensing arc top -->
+  <path d="M230 150 A20 20 0 0 1 270 200" stroke="rgba(125,211,252,0.4)" stroke-width="2" fill="none"/>
+  <!-- orbit ring -->
+  <ellipse cx="250" cy="175" rx="130" ry="70" fill="none" stroke="rgba(169,123,255,0.2)" stroke-width="1"/>
+  <!-- player planet -->
+  <circle cx="250" cy="175" r="8" fill="#c084fc" opacity="0.9"/>
+  <!-- debris -->
+  <circle cx="320" cy="120" r="5" fill="#f8fafc"/>
+  <circle cx="380" cy="200" r="4" fill="#f8fafc"/>
+  <circle cx="350" cy="260" r="6" fill="#f8fafc"/>
+  <circle cx="200" cy="220" r="4" fill="#f8fafc"/>
+  <circle cx="120" cy="180" r="5" fill="#f8fafc"/>
+  <!-- title + tagline -->
+  <text x="250" y="330" text-anchor="middle" font-family="ui-monospace,'SF Mono',Monospace,sans-serif" font-size="14" fill="#94a3b8" letter-spacing="3">ORBIT DODGE</text>
+  <text x="250" y="350" text-anchor="middle" font-size="10" fill="#64748b">kendalikan planet, hindari pecahan</text>
+</svg>

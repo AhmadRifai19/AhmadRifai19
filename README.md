@@ -46,9 +46,28 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
 
 ---
 
+## 🎮 ARCADE MODE
+
+<div align="center">
+
+  <a href="https://ahmadrifai19.github.io/AhmadRifai19/">
+    <img src="./assets/screenshots/orbit-dodge.svg" alt="Orbit Dodge — dodge debris around a black hole" width="500">
+  </a>
+
+  <br>
+
+  <p><b>ORBIT DODGE</b> — Kendalikan planet kecil mengorbit di sekitar lubang hitam. Hindari pecahan debris yang mendekat. Skor tinggi disimpan di browsermu.</p>
+
+  <a href="https://ahmadrifai19.github.io/AhmadRifai19/" class="btn" style="display:inline-block;margin-top:12px;padding:10px 20px;font-family:ui-monospace,sans-serif;background:#7dd3fc;color:#04050a;border-radius:4px;letter-spacing:2px;text-transform:uppercase;">▶ MAIN GAME</a>
+
+</div>
+
 <p align="center">
+
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/orbit-end-dark.svg">
     <img alt="End of transmission. See you on the other side." src="./assets/orbit-end-light.svg" width="100%">
   </picture>
+
 </p>
+
