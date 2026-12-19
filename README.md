@@ -22,7 +22,25 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
 
 > **Current objective** — Sistem Pakar Medis & backend project.
 
+#### ◢ Operator profile
+
 <div align="center">
+  <img src="./assets/profile-frame.svg" alt="Animated Operator Profile Scan" width="400">
+</div>
+
+<details>
+<summary style="cursor: pointer; font-family: monospace; color: #00f0ff;">▸ TAP TO REVEAL OPERATOR STATUS</summary>
+
+| **STATUS** | **DETAILS** |
+| :-- | :-- |
+| **OPERATOR** | `SHAMMAD` |
+| **ROLE** | Cyber Enthusiast · Student |
+| **LOCATION** | Politeknik Negeri Madiun |
+| **STATUS** | 🟢 ONLINE & ACTIVE |
+
+</details>
+
+---
 
 #### ◢ Flight log
 

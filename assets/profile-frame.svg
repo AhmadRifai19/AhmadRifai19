@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
+  <defs>
+    <!-- Neon glow filter for the border -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <!-- Clip path to make the profile image round -->
+    <clipPath id="roundClip">
+      <circle cx="200" cy="100" r="90" />
+    </clipPath>
+  </defs>
+
+  <!-- Animated background sweep (the scanning line) -->
+  <g opacity="0.5">
+    <line x1="110" y1="100" x2="290" y2="100" stroke="#00f0ff" stroke-width="2">
+      <animate attributeName="y1" values="10; 190; 10" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="y2" values="10; 190; 10" dur="4s" repeatCount="indefinite" />
+    </line>
+  </g>
+
+  <!-- Circular border frame -->
+  <circle cx="200" cy="100" r="95" fill="none" stroke="#00f0ff" stroke-width="4" filter="url(#glow)">
+    <animate attributeName="r" values="95;97;95" dur="2s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- The profile image (clipped into a circle) -->
+  <image href="./profile-portrait.png" x="110" y="10" width="180" height="180" clip-path="url(#roundClip)" />
+
+  <!-- Animated scan line across the image -->
+  <line x1="110" y1="100" x2="290" y2="100" stroke="#00f0ff" stroke-width="2" opacity="0.8">
+    <animate attributeName="y1" values="10; 190; 10" dur="3s" repeatCount="indefinite" />
+    <animate attributeName="y2" values="10; 190; 10" dur="3s" repeatCount="indefinite" />
+  </line>
+</svg>
