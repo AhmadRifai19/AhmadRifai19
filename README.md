@@ -28,24 +28,18 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
 
 <img src="./assets/profile-frame.svg" alt="Operator Profile Scan" width="320">
 
-<table>
-  <tr>
-    <td width="250"><b>OPERATOR</b></td>
-    <td width="250"><code>SHAMMAD</code></td>
-  </tr>
-  <tr>
-    <td width="250"><b>ROLE</b></td>
-    <td width="250">Cyber Enthusiast · Student</td>
-  </tr>
-  <tr>
-    <td width="250"><b>LOCATION</b></td>
-    <td width="250">Politeknik Negeri Madiun</td>
-  </tr>
-  <tr>
-    <td width="250"><b>STATUS</b></td>
-    <td width="250">🟢 ONLINE & ACTIVE</td>
-  </tr>
-</table>
+#### ◢ Operator profile
+
+<div align="center">
+
+<img src="./assets/profile-frame.svg" alt="Operator Profile Scan" width="320">
+
+<p>
+  <strong>OPERATOR</strong> — <code>SHAMMAD</code><br>
+  <strong>ROLE</strong> — Cyber Enthusiast · Student<br>
+  <strong>LOCATION</strong> — Politeknik Negeri Madiun<br>
+  <strong>STATUS</strong> — 🟢 ONLINE & ACTIVE
+</p>
 
 </div>
 
@@ -55,19 +49,23 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
 
 #### ◢ Tech stack
 
-| ⚙️ Languages | 🧰 Frameworks & Tools |
-| :-- | :-- |
-| Java · Python · Kotlin | Django · Flask |
-| HTML · CSS · JavaScript | Node.js · Git |
-| SQL | Figma · VS Code |
+<p>
+  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <br>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
 
 #### ◢ Selected projects
 
-| Project | Stack | Description |
-| :-- | :-- | :-- |
-| **[Project-Halo-Sehat](https://github.com/AhmadRifai19/Project-Halo-Sehat)** | Kotlin | Health app for Android |
-| **[Sistem_Pakar_Medis](https://github.com/AhmadRifai19/Sistem_Pakar_Medis)** | HTML · Python | Medical expert system |
-| **[Orbit Dodge](https://ahmadrifai19.github.io/AhmadRifai19/)** | HTML · Canvas · JS | Browser arcade game |
+- **[Project-Halo-Sehat](https://github.com/AhmadRifai19/Project-Halo-Sehat)** · *Health app for Android*
+- **[Sistem_Pakar_Medis](https://github.com/AhmadRifai19/Sistem_Pakar_Medis)** · *Medical expert system*
+- **[Orbit Dodge](https://ahmadrifai19.github.io/AhmadRifai19/)** · *Browser arcade game*
 
 </div>
 
