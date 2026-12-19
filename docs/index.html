@@ -6,149 +6,180 @@
 <title>Orbit Dodge • AhmadRifai19</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:#0a0d18;color:#e2e8f0;font-family:ui-monospace,'SF Mono',Monospace,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;overflow:hidden}
-h1{font-size:28px;letter-spacing:6px;margin-bottom:4px;color:#7dd3fc}
-p{font-size:13px;color:#94a3b8;margin-bottom:24px;line-height:1.5}
-canvas{border:1px solid #1e293b;background:#04050a;border-radius:6px}
-.controls{margin-top:16px;display:flex;gap:24px;color:#cbd5e0;font-size:12px;letter-spacing:1px}
+body{
+  background:#0a0d18;color:#e2e8f0;
+  font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  min-height:100vh;overflow:hidden;padding:12px;
+}
+h1{font-size:24px;letter-spacing:6px;margin-bottom:14px;color:#7dd3fc;text-align:center}
+canvas{border:1px solid #1e293b;background:#04050a;border-radius:6px;max-width:100%;touch-action:none}
+.controls{margin-top:14px;display:flex;gap:20px;flex-wrap:wrap;justify-content:center;color:#cbd5e0;font-size:11px;letter-spacing:1px}
+.hud{margin-top:14px;display:flex;gap:28px;font-size:12px;letter-spacing:2px}
+.hud span b{color:#7dd3fc;font-weight:700}
 button{
-  background:#7dd3fc;color:#04050a;border:none;padding:10px 20px;font-family:inherit;font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase;cursor:pointer;border-radius:4px
+  background:#7dd3fc;color:#04050a;border:none;padding:12px 24px;
+  font-family:inherit;font-weight:700;font-size:13px;letter-spacing:2px;
+  text-transform:uppercase;cursor:pointer;border-radius:4px;
 }
 button:hover{filter:brightness(1.2)}
 button:focus{outline:2px solid #a7adbf;outline-offset:2}
+#overlay{
+  position:fixed;inset:0;z-index:10;
+  background:rgba(4,5,10,.94);backdrop-filter:blur(4px);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:14px;padding:24px;text-align:center;
+}
+#overlay[hidden]{display:none}
+#overlay h2{font-size:22px;letter-spacing:8px;color:#7dd3fc}
+#overlay p{font-size:13px;color:#94a3b8;line-height:1.6;max-width:420px}
+#overlay small{font-size:11px;color:#64748b}
 </style>
 </head>
 <body>
 
-<h1>ORBIT DODGE</p>
+<h1>ORBIT DODGE</h1>
 
 <canvas id="c" width="500" height="500"></canvas>
 
 <div class="controls">
-  <span>← / A : Counter-clockwise</span>
-  <span>→ / D : Clockwise</span>
+  <span>← / A : counter-clockwise</span>
+  <span>→ / D : clockwise</span>
+  <span>tap kiri / kanan canvas (mobile)</span>
 </div>
 
-<div style="margin-top:24px;text-align:center;">
-  <span class="hi">HI <span id="hi">0</span></span>
-  <span class="score">SCORE <span id="s">0</span></span>
+<div class="hud">
+  <span>HI <b id="hi">0</b></span>
+  <span>SCORE <b id="s">0</b></span>
 </div>
 
-<div id="overlay" style="
-  position:fixed;inset:0;background:rgba(4,5,10,0.95);
-  display:flex;flex-direction:column;align-items:center;justify-content:center;
-  z-index:10;gap:12px;padding:24px;backdrop-filter:blur(4px);
-">
-  <h2 style="font-size:24px;letter-spacing:8px;color:#7dd3fc;">ORBIT DODGE</h2>
-  <p style="font-size:14px;color:#94a3b8;">Kendalikan planet kecil mengorbit di sekitar lubang hitam. Hindari pecahan debris yang mendekat.</p>
-  <p style="font-size:12px;color:#64748b;">← / A : naik sudut | → / D : turun sudut</p>
-  <button id="start" style="font-size:13px;padding:12px 24px;">LAUNCH</button>
+<div id="overlay">
+  <h2>ORBIT DODGE</h2>
+  <p>Kendalikan planet kecil mengorbit di sekitar lubang hitam. Hindari pecahan debris yang mendekat.</p>
+  <small>← / A : naik sudut &nbsp;·&nbsp; → / D : turun sudut</small>
+  <button id="start">LAUNCH</button>
 </div>
 
 <script>
 (function(){
   const c=document.getElementById('c');
   const ctx=c.getContext('2d');
-  const W=c.width, H=c.height;
-  const CX=W/2, CY=H/2;
-
+  const W=c.width,H=c.height,CX=W/2,CY=H/2;
   const scoreE=document.getElementById('s');
   const hiE=document.getElementById('hi');
-  const start=document.getElementById('start');
   const overlay=document.getElementById('overlay');
+  const start=document.getElementById('start');
 
-  let state='MENU'; // MENU PLAY OVER
-  let angle=Math.PI/2;
-  let angVel=0.025;
-  let radius=150;
+  let state='MENU';
+  let angle=Math.PI/2,angVel=0.025;
+  const RX=150,RY=82;
   let score=0;
-  let hi=localStorage.getItem('od_hi')||0;
+  let hi=parseInt(localStorage.getItem('od_hi')||'0',10)||0;
   hiE.textContent=hi;
+  let debris=[];
+  let spawnTimer=0;
+  const KEYS={};
 
-  let debris=[]; let spawnTimer=0; let frame=0;
-  const KEYS={}; window.onkeydown=e=>{KEYS[e.key]=true}; window.onkeyup=e=>{KEYS[e.key]=false};
+  window.addEventListener('keydown',e=>{
+    if(['ArrowLeft','ArrowRight',' ','a','A','d','D'].includes(e.key)) e.preventDefault();
+    KEYS[e.key]=true;
+    if((e.key===' '||e.key==='Enter')&&state!=='PLAY') reset();
+  });
+  window.addEventListener('keyup',e=>{KEYS[e.key]=false});
 
-  start.onclick=()=>{state='PLAY'; overlay.classList.add('hidden'); score=0; scoreE.textContent='0'; requestAnimationFrame(loop);};
+  function tap(e){
+    if(state!=='PLAY') return;
+    const r=c.getBoundingClientRect();
+    const x=(e.touches?e.touches[0].clientX:e.clientX)-r.left;
+    angVel += x<r.width/2 ? -0.02 : 0.02;
+    angVel=Math.max(-0.09,Math.min(0.09,angVel));
+  }
+  c.addEventListener('mousedown',tap);
+  c.addEventListener('touchstart',e=>{e.preventDefault();tap(e)},{passive:false});
+
+  function reset(){
+    state='PLAY';score=0;scoreE.textContent='0';
+    debris=[];spawnTimer=0;angle=Math.PI/2;angVel=0.025;
+    overlay.hidden=true;
+  }
+  start.addEventListener('click',reset);
+  function gameOver(){
+    state='OVER';
+    const s=Math.floor(score);
+    if(s>hi){hi=s;localStorage.setItem('od_hi',String(hi));hiE.textContent=hi;}
+    overlay.hidden=false;
+    overlay.innerHTML='<h2>CRUSHED</h2><p>Skor akhir: <b>'+s+'</b><br>High score: <b>'+hi+'</b></p><button id="again">MAIN LAGI</button>';
+    document.getElementById('again').addEventListener('click',reset);
+  }
 
   function spawn(){
-    const side=Math.floor(Math.random()*4);
-    let x,y,vx,vy,speed=1.5+Math.random()*2+score*0.002;
-    const a=Math.random()*Math.PI*2; const d=300+Math.random()*120;
-    x=CX+Math.cos(a)*d; y=CY+Math.sin(a)*d;
-    const dx=CX-x, dy=CY-y; const len=Math.hypot(dx,dy);
-    vx=(dx/len)*speed*(0.7+Math.random()*0.6);
-    vy=(dy/len)*speed*(0.7+Math.random()*0.6);
-    const sz=4+Math.random()*8;
-    debris.push({x,y,vx,vy,sz,a:Math.random()*Math.PI*2});
+    const a=Math.random()*Math.PI*2;
+    const d=300+Math.random()*120;
+    const x=CX+Math.cos(a)*d,y=CY+Math.sin(a)*d;
+    const dx=CX-x,dy=CY-y,len=Math.hypot(dx,dy)||1;
+    const speed=1.4+Math.random()*1.8+Math.min(score*0.002,2.2);
+    const v=0.7+Math.random()*0.6;
+    debris.push({x,y,vx:dx/len*speed*v,vy:dy/len*speed*v,sz:4+Math.random()*7,rot:Math.random()*Math.PI*2});
     spawnTimer=0;
   }
 
-  function loop(){
+  function frame(){
     ctx.clearRect(0,0,W,H);
-
-    // starfield
-    ctx.fillStyle='#e2e8f0'; ctx.globalAlpha=0.15;
-    for(let i=0;i<50;i++){
-      const sx=(Math.sin(i*123.45)*0.5+0.5)*W;
-      const sy=(Math.cos(i*97.31)*0.5+0.5)*H;
-      ctx.fillRect(sx,sy,1,1);
-    } ctx.globalAlpha=1;
-
-    // black hole glow
-    const g=ctx.createRadialGradient(CX,CY,4,CX,CY,110);
-    g.addColorStop(0,'#ffb86b'); g.addColorStop(0.25,'#ffc47a'); g.addColorStop(0.5,'rgba(125,211,252,0.06)'); g.addColorStop(1,'transparent');
-    ctx.fillStyle=g; ctx.beginPath(); ctx.arc(CX,CY,110,0,Math.PI*2); ctx.fill();
-    ctx.strokeStyle='#7dd3fc'; ctx.lineWidth=2; ctx.beginPath(); ctx.arc(CX,CY,70,0,Math.PI*2); ctx.stroke();
-    ctx.fillStyle='#000'; ctx.beginPath(); ctx.arc(CX,CY,68,0,Math.PI*2); ctx.fill();
-
-    // debris
-    for(let i=debris.length-1;i>=0;i--){
-      const d=debris[i]; d.x+=d.vx; d.y+=d.vy; d.vx*=0.998; d.vy*=0.998;
-      ctx.fillStyle='#f8fafc'; ctx.beginPath(); ctx.arc(d.x,d.y,d.sz,0,Math.PI*2); ctx.fill();
-      // collision player
-      const px=CX+Math.cos(angle)*radius; const py=CY+Math.sin(angle)*radius*0.55;
-      if(Math.hypot(d.x-px,d.y-py)<d.sz+7){ gameOver(); }
-      // into hole
-      if(Math.hypot(d.x-CX,d.y-CY)<70){ debris.splice(i,1); score+=5; scoreE.textContent=Math.floor(score); }
-      if(Math.hypot(d.x-CX,d.y-CY)>380){ debris.splice(i,1); }
+    // stars
+    ctx.fillStyle='#e2e8f0';ctx.globalAlpha=.16;
+    for(let i=0;i<60;i++){
+      ctx.fillRect((Math.sin(i*123.45)*.5+.5)*W,(Math.cos(i*97.31)*.5+.5)*H,1,1);
     }
+    ctx.globalAlpha=1;
+    // black hole
+    const g=ctx.createRadialGradient(CX,CY,5,CX,CY,115);
+    g.addColorStop(0,'#ffb86b');g.addColorStop(.22,'#ffc47a');
+    g.addColorStop(.5,'rgba(125,211,252,.07)');g.addColorStop(1,'transparent');
+    ctx.fillStyle=g;ctx.beginPath();ctx.arc(CX,CY,115,0,Math.PI*2);ctx.fill();
+    ctx.strokeStyle='#7dd3fc';ctx.lineWidth=2;ctx.beginPath();ctx.arc(CX,CY,70,0,Math.PI*2);ctx.stroke();
+    ctx.fillStyle='#000';ctx.beginPath();ctx.arc(CX,CY,68,0,Math.PI*2);ctx.fill();
 
-    // spawn timer
-    spawnTimer++; if(spawnTimer>Math.max(18,45-score*0.1)){spawn();}
+    const px=CX+Math.cos(angle)*RX,py=CY+Math.sin(angle)*RY;
 
-    // controls
     if(state==='PLAY'){
-      if(KEYS['ArrowLeft']||KEYS['a']||KEYS['A']) angVel-=0.0015;
-      if(KEYS['ArrowRight']||KEYS['d']||KEYS['D']) angVel+=0.0015;
+      if(KEYS['ArrowLeft']||KEYS['a']||KEYS['A']) angVel-=0.0016;
+      if(KEYS['ArrowRight']||KEYS['d']||KEYS['D']) angVel+=0.0016;
       angVel=Math.max(-0.09,Math.min(0.09,angVel));
-      angle+=angVel; angVel*=0.994;
-      score+=0.15; scoreE.textContent=Math.floor(score);
+      angle+=angVel;angVel*=0.995;
+      score+=0.12;
+      scoreE.textContent=String(Math.floor(score));
+
+      spawnTimer++;
+      if(spawnTimer>Math.max(16,44-score*0.09)) spawn();
+
+      for(let i=debris.length-1;i>=0;i--){
+        const d=debris[i];
+        d.x+=d.vx;d.y+=d.vy;d.vx*=.998;d.vy*=.998;d.rot+=.05;
+        const dist=Math.hypot(d.x-CX,d.y-CY);
+        if(dist<70||dist>400){debris.splice(i,1);score+=dist<70?5:0;continue;}
+        if(Math.hypot(d.x-px,d.y-py)<d.sz+7){gameOver();break;}
+      }
     }
 
-    // player planet
-    ctx.shadowColor='#a97bff'; ctx.shadowBlur=12;
-    ctx.fillStyle='#c084fc';
-    const px=CX+Math.cos(angle)*radius; const py=CY+Math.sin(angle)*radius*0.55;
-    ctx.beginPath(); ctx.arc(px,py,7,0,Math.PI*2); ctx.fill();
+    // draw debris
+    ctx.fillStyle='#f8fafc';
+    for(const d of debris){
+      ctx.save();ctx.translate(d.x,d.y);ctx.rotate(d.rot);
+      ctx.fillRect(-d.sz,-d.sz*.5,d.sz*2,d.sz);
+      ctx.restore();
+    }
+    // orbit path
+    ctx.strokeStyle='rgba(169,123,255,.18)';ctx.lineWidth=1;
+    ctx.beginPath();ctx.ellipse(CX,CY,RX,RY,0,0,Math.PI*2);ctx.stroke();
+    // player
+    ctx.shadowColor='#a97bff';ctx.shadowBlur=14;
+    ctx.fillStyle='#c084fc';ctx.beginPath();ctx.arc(px,py,7,0,Math.PI*2);ctx.fill();
     ctx.shadowBlur=0;
-    ctx.strokeStyle='rgba(169,123,255,0.15)';
-    ctx.beginPath(); ctx.ellipse(CX,CY,radius,radius*0.55,0,0,Math.PI*2); ctx.stroke();
 
-    frame++;
-    requestAnimationFrame(loop);
+    requestAnimationFrame(frame);
   }
-
-  function gameOver(){
-    state='OVER';
-    if(score>hi){ hi=Math.floor(score); localStorage.setItem('od_hi',hi); hiE.textContent=hi; }
-    overlay.classList.remove('hidden');
-    overlay.innerHTML=`<h2 style="font-size:24px;letter-spacing:8px;color:#7dd3fc;">CRUSHED</h2><p style="font-size:14px;color:#94a3b8;">Skor akhir: <b>${Math.floor(score)}</b><br>High score: <b>${hi}</b></p><button id="restart" style="font-size:13px;padding:10px 20px;">MAIN LAGI</button>`;
-    document.getElementById('restart').onclick=()=>{state='PLAY'; overlay.classList.add('hidden'); score=0; scoreE.textContent='0'; debris=[]; spawnTimer=0; requestAnimationFrame(loop);};
-  }
-
-  loop();
+  requestAnimationFrame(frame);
 })();
 </script>
-
 </body>
 </html>
