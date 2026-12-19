@@ -94,53 +94,35 @@
   <!-- dashed orbit ellipse (the path both objects follow) -->
   <ellipse cx="600" cy="190" rx="300" ry="115" fill="none" stroke="#7dd3fc" stroke-width="1" stroke-dasharray="3 6" opacity="0.45"/>
 
-  <!-- planet: moves ALONG the orbit using animateMotion with a matching path -->
+  <!-- planet: purple -->
   <circle cx="0" cy="0" r="9" fill="#c084fc">
     <animateMotion dur="6s" repeatCount="indefinite"
       path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
   </circle>
 
-  <!-- single debris dot, EXACT same path as planet (not reversed), half-cycle behind via begin -->
+  <!-- debris: white dot, half-cycle behind -->
   <circle cx="0" cy="0" r="5" fill="#f8fafc">
     <animateMotion dur="6s" begin="-3s" repeatCount="indefinite"
       path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
   </circle>
 
-  <!-- comet 1: glow ring around head, follows orbit -->
-  <g>
-    <circle cx="0" cy="0" r="10" fill="none" stroke="#c084fc" stroke-width="2" opacity="0.35">
-      <animateMotion dur="6s" repeatCount="indefinite"
-        path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
-    </circle>
-    <circle cx="0" cy="0" r="5" fill="#c084fc">
-      <animateMotion dur="6s" repeatCount="indefinite"
-        path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
-    </circle>
-  </g>
+  <!-- comet 1: bright yellow-gold, 1.5s offset -->
+  <circle cx="0" cy="0" r="7" fill="#fde047">
+    <animateMotion dur="6s" begin="-1.5s" repeatCount="indefinite"
+      path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
+  </circle>
 
-  <!-- comet 2: glow ring around head, 1s behind -->
-  <g>
-    <circle cx="0" cy="0" r="9" fill="none" stroke="#7dd3fc" stroke-width="2" opacity="0.3">
-      <animateMotion dur="6s" begin="-1s" repeatCount="indefinite"
-        path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
-    </circle>
-    <circle cx="0" cy="0" r="4.5" fill="#7dd3fc">
-      <animateMotion dur="6s" begin="-1s" repeatCount="indefinite"
-        path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
-    </circle>
-  </g>
+  <!-- comet 2: neon green, 3s offset -->
+  <circle cx="0" cy="0" r="6" fill="#4ade80">
+    <animateMotion dur="6s" begin="-3s" repeatCount="indefinite"
+      path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
+  </circle>
 
-  <!-- comet 3: glow ring around head, 2s ahead -->
-  <g>
-    <circle cx="0" cy="0" r="10" fill="none" stroke="#ff6b6b" stroke-width="2" opacity="0.3">
-      <animateMotion dur="6s" begin="2s" repeatCount="indefinite"
-        path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
-    </circle>
-    <circle cx="0" cy="0" r="5" fill="#ff6b6b">
-      <animateMotion dur="6s" begin="2s" repeatCount="indefinite"
-        path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
-    </circle>
-  </g>
+  <!-- comet 3: hot pink, 4.5s offset -->
+  <circle cx="0" cy="0" r="6" fill="#f43f5e">
+    <animateMotion dur="6s" begin="-4.5s" repeatCount="indefinite"
+      path="M 300 190 A 300 115 0 1 1 900 190 A 300 115 0 1 1 300 190"/>
+  </circle>
 
   <!-- the black hole: soft accretion glow + solid dark body + cold event-horizon rim -->
   <circle cx="600" cy="190" r="44" fill="#000"/>
