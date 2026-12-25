@@ -85,7 +85,7 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=AhmadRifai19&theme=tokyonight&hide_border=true&background=0a0d18" alt="GitHub Streak" width="98%" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=AhmadRifai19&theme=tokyonight&hide_border=true&background=0a0d18&v=2" alt="GitHub Streak" width="98%" />
 <br>
 <img src="https://github-profile-trophy.vercel.app/?username=AhmadRifai19&theme=tokyonight&no-frame=true&margin-w=15&column=4" alt="GitHub Trophies" width="98%" />
 
