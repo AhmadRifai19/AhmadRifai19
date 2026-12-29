@@ -24,11 +24,14 @@
     <td valign="middle">
       <p><strong>OPERATOR</strong> — <code>Ahmad Rifai</code><br>
       <strong>LOCATION</strong> — Politeknik Negeri Madiun<br>
-      <strong>STATUS</strong> — 🟢 ONLINE &amp; ACTIVE</p>
-      <p>Cyber enthusiast & student focused on mobile applications (<strong>Flutter</strong>), backend systems (<strong>Django / Supabase</strong>), and interactive web experiences.</p>
+      <strong>STATUS</strong> — 🟢 ONLINE &amp; ACTIVE<br>
+      <strong>SINCE</strong> — <code>2024</code></p>
+      <p>Cyber enthusiast & student focused on mobile applications (<strong>Flutter</strong>), backend systems (<strong>Django / Supabase</strong>), and interactive web experiences. Currently exploring <strong>real-time data pipelines</strong> and <strong>ML inference in mobile</strong>.</p>
     </td>
   </tr>
 </table>
+
+> **BIO** — I build small things with big curiosity: shipping mobile apps, backend systems, and playful browser experiments. Always orbiting something new.
 
 ---
 
@@ -41,17 +44,49 @@
 | **Frontend & Web** | <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"></a> |
 | **Tools & Orbit** | <a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" alt="Git"></a> <a href="https://vercel.com"><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"></a> <a href="https://www.linux.org"><img src="https://img.shields.io/badge/Linux-FCC68A?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"></a> <a href="https://code.visualstudio.com"><img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"></a> |
 
+**Currently Exploring:**
+
+<img src="https://img.shields.io/badge/Exploring-Real_Time_Streams-7dd3fc?style=flat-square" alt="Exploring">
+<img src="https://img.shields.io/badge/Exploring-ML_Inference_on_Mobile-7dd3fc?style=flat-square" alt="Exploring">
+<img src="https://img.shields.io/badge/Exploring-Flutter_Desktop-7dd3fc?style=flat-square" alt="Exploring">
+
 ---
 
 ## 🚀 Active Missions (Key Projects)
 
 | Mission | Stack | Description | Status |
 | :--- | :--- | :--- | :--- |
-| **[student-companion](https://github.com/AhmadRifai19/student-companion)** | Flutter · Supabase | Mobile app for classes, tasks, and finance with real-time sync | 🟢 `Active / Live` |
-| **[Sistem_Pakar_Medis](https://github.com/AhmadRifai19/Sistem_Pakar_Medis)** | Django · Python | Medical expert system and diagnostic workflow | 🟡 `In Orbit` |
-| **[Project-Halo-Sehat](https://github.com/AhmadRifai19/Project-Halo-Sehat)** | Kotlin | Android health & wellness assistant | 🟡 `In Orbit` |
-| **[Menfess-Instagram-Analitics](https://github.com/AhmadRifai19/Menfess-Instagram-Analitics)** | TypeScript | Instagram analytics and sentiment reporting dashboard | 🟢 `Deployed` |
-| **[landing-ews-banjir](https://github.com/AhmadRifai19/landing-ews-banjir)** | HTML · CSS · JS | Early warning system landing page & telemetry UI | 🟢 `Deployed` |
+| **[student-companion](https://github.com/AhmadRifai19/student-companion)** | Flutter · Supabase | Mobile app for classes, tasks, and finance with real-time sync | 🟢 Live |
+| **[Sistem_Pakar_Medis](https://github.com/AhmadRifai19/Sistem_Pakar_Medis)** | Django · Python | Medical expert system and diagnostic workflow | 🟡 In Development |
+| **[Project-Halo-Sehat](https://github.com/AhmadRifai19/Project-Halo-Sehat)** | Kotlin | Android health & wellness assistant | 🟡 In Development |
+| **[Menfess-Instagram-Analitics](https://github.com/AhmadRifai19/Menfess-Instagram-Analitics)** | TypeScript | Instagram analytics and sentiment reporting dashboard | 🟢 Deployed |
+| **[landing-ews-banjir](https://github.com/AhmadRifai19/landing-ews-banjir)** | HTML · CSS · JS | Early warning system landing page & telemetry UI | 🟢 Deployed |
+
+<details>
+<summary><strong>🗂️ All Missions (18 repos)</strong> — expand to see everything</summary>
+
+| Mission | Stack | Status |
+| :--- | :--- | :--- |
+| **[9router](https://github.com/AhmadRifai19/9router)** | — | 🔸 Idle |
+| **[AhmadRifai19](https://github.com/AhmadRifai19/AhmadRifai19)** | JavaScript | 🟢 Active |
+| **[aniverse](https://github.com/AhmadRifai19/aniverse)** | — | 🔸 Idle |
+| **[Aniverse_API](https://github.com/AhmadRifai19/Aniverse_API)** | TypeScript | 🔸 Idle |
+| **[Belajar-Python](https://github.com/AhmadRifai19/Belajar-Python)** | HTML | 🔸 Idle |
+| **[CRUD-Toko-HP](https://github.com/AhmadRifai19/CRUD-Toko-HP)** | — | 🔸 Idle |
+| **[Dataset-Mahasiswa](https://github.com/AhmadRifai19/Dataset-Mahasiswa)** | — | 🔸 Idle |
+| **[DWP](https://github.com/AhmadRifai19/DWP)** | HTML | 🔸 Idle |
+| **[landing-ews-banjir](https://github.com/AhmadRifai19/landing-ews-banjir)** | HTML · CSS · JS | 🟢 Deployed |
+| **[Menfess-Instagram-Analitics](https://github.com/AhmadRifai19/Menfess-Instagram-Analitics)** | TypeScript | 🟢 Deployed |
+| **[notch-island-custom](https://github.com/AhmadRifai19/notch-island-custom)** | JavaScript | 🔸 Idle |
+| **[Project-Halo-Sehat](https://github.com/AhmadRifai19/Project-Halo-Sehat)** | Kotlin | 🟡 In Development |
+| **[Project_UAS](https://github.com/AhmadRifai19/Project_UAS)** | HTML | 🔸 Idle |
+| **[Sistem_Pakar_Medis](https://github.com/AhmadRifai19/Sistem_Pakar_Medis)** | Django · Python | 🟡 In Development |
+| **[student-companion](https://github.com/AhmadRifai19/student-companion)** | Flutter · Supabase | 🟢 Live |
+| **[Uts_DWP_253307049](https://github.com/AhmadRifai19/Uts_DWP_253307049)** | CSS | 🔸 Idle |
+| **[Web-UAS](https://github.com/AhmadRifai19/Web-UAS)** | Python | 🔸 Idle |
+| **[Website-image-sequence](https://github.com/AhmadRifai19/Website-image-sequence)** | CSS | 🔸 Idle |
+
+</details>
 
 ---
 
@@ -91,6 +126,25 @@
   </p>
 
 </div>
+
+---
+
+## 📡 Reach Me
+
+<table align="center">
+  <tr>
+    <td align="center" width="200">
+      <a href="mailto:ahmadrifai.dev@gmail.com">
+        <img src="https://img.shields.io/badge/Email-ff2bd6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+      </a>
+    </td>
+    <td align="center" width="200">
+      <a href="https://github.com/AhmadRifai19">
+        <img src="https://img.shields.io/badge/GitHub-00f0ff?style=for-the-badge&logo=github&logoColor=black" alt="GitHub">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
