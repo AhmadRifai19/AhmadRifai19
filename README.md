@@ -11,6 +11,7 @@
 
 ![email](https://img.shields.io/badge/Email-ff2bd6?style=for-the-badge&logo=gmail&logoColor=white)
 ![github](https://img.shields.io/badge/GitHub-00f0ff?style=for-the-badge&logo=github&logoColor=black)
+![fluttr](https://img.shields.io/badge/Flutter-Dart?style=for-the-badge&logo=flutter&logoColor=white)
 
 </div>
 
@@ -18,9 +19,9 @@
 
 #### ◢ Mission brief
 
-Cyber enthusiast learning **Java & Python**, building small things with big curiosity. Currently orbiting two systems: a medical expert system and a health backend.
+Cyber enthusiast at **Politeknik Negeri Madiun**, building small things with big curiosity. Currently orbiting a student companion app — **Flutter + Supabase realtime** — alongside Django backends and fuzzy-logic data experiments.
 
-> **Current objective** — Sistem Pakar Medis & backend project.
+> **Current objective** — `student-companion` (mobile) & live analytics dashboards.
 
 #### ◢ Operator profile
 
@@ -32,33 +33,35 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
   <strong>OPERATOR</strong> — <code>SHAMMAD</code><br>
   <strong>ROLE</strong> — Cyber Enthusiast · Student<br>
   <strong>LOCATION</strong> — Politeknik Negeri Madiun<br>
-  <strong>STATUS</strong> — 🟢 ONLINE & ACTIVE
+  <strong>STATUS</strong> — 🟢 ONLINE &amp; ACTIVE
 </p>
 
 </div>
 
-> **BIO** — Cyber enthusiast who loves building small things with big curiosity. Currently focused on learning **Java & Python**, exploring backend systems, and crafting playful experiments in the browser. Always orbiting something new.
+> **BIO** — Cyber enthusiast who loves building small things with big curiosity. Currently focused on **Flutter & Python**, shipping mobile apps and backend systems, and crafting playful experiments in the browser. Always orbiting something new.
 
 <div align="center">
 
 #### ◢ Tech stack
 
 <p>
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Flutter-Dart-005697?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <br>
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <br>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Supabase-3ecf8c?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
 #### ◢ Selected projects
 
-- **[Project-Halo-Sehat](https://github.com/AhmadRifai19/Project-Halo-Sehat)** · *Health app for Android*
-- **[Sistem_Pakar_Medis](https://github.com/AhmadRifai19/Sistem_Pakar_Medis)** · *Medical expert system*
+- **[student-companion](https://github.com/AhmadRifai19/student-companion)** · *Flutter mobile app — classes, tasks & finance with live Supabase sync*
+- **[Sistem_Pakar_Medis](https://github.com/AhmadRifai19/Sistem_Pakar_Medis)** · *Medical expert system · Django*
+- **[Project-Halo-Sehat](https://github.com/AhmadRifai19/Project-Halo-Sehat)** · *Health app for Android · Kotlin*
+- **[Menfess-Instagram-Analitics](https://github.com/AhmadRifai19/Menfess-Instagram-Analitics)** · *Instagram analytics dashboard with sentiment charts*
 - **[Orbit Dodge](https://ahmadrifai19.github.io/AhmadRifai19/)** · *Browser arcade game*
 
 </div>
@@ -69,8 +72,10 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
 
 | Mission | Vehicle | Status |
 | :-- | :-- | :-- |
-| **MSN-01** [Project-Halo-Sehat](https://github.com/AhmadRifai19/Project-Halo-Sehat) | Kotlin | 🟡 in orbit |
-| **MSN-02** [Sistem_Pakar_Medis](https://github.com/AhmadRifai19/Sistem_Pakar_Medis) | HTML · Python | 🟡 in orbit |
+| **MSN-01** [student-companion](https://github.com/AhmadRifai19/student-companion) | Flutter · Supabase | 🟢 live & syncing |
+| **MSN-02** [Sistem_Pakar_Medis](https://github.com/AhmadRifai19/Sistem_Pakar_Medis) | Django · Python | 🟡 in orbit |
+| **MSN-03** [Project-Halo-Sehat](https://github.com/AhmadRifai19/Project-Halo-Sehat) | Kotlin | 🟡 in orbit |
+| **MSN-04** [Menfess-Instagram-Analitics](https://github.com/AhmadRifai19/Menfess-Instagram-Analitics) | TS · Vercel | 🟢 deployed |
 
 #### ◢ Mission telemetry
 

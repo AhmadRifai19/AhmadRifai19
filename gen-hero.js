@@ -26,11 +26,11 @@ const MONO = "ui-monospace, 'SF Mono', Menlo, Consolas, monospace";
 const SANS = "'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif";
 
 const repos = [
-  { name: "Sistem_Pakar_Medis", lang: "Python", color: "#3fb950", side: "end", x: 250, y: 145 },
+  { name: "student-companion", lang: "Dart · Flutter", color: "#3fb950", side: "end", x: 250, y: 145 },
   { name: "Project-Halo-Sehat", lang: "Kotlin", color: "#a97bff", side: "end", x: 380, y: 92 },
-  { name: "landing-ews-banjir", lang: "HTML", color: "#f06529", side: "start", x: 820, y: 110 },
-  { name: "Menfess-Analytics", lang: "Django", color: "#3178c6", side: "start", x: 875, y: 198 },
-  { name: "notch-island", lang: "JS", color: "#f7df1e", side: "start", x: 790, y: 285 },
+  { name: "Menfess-Instagram-Analitics", lang: "TS · Vercel", color: "#3178c6", side: "start", x: 820, y: 110 },
+  { name: "Sistem_Pakar_Medis", lang: "Django", color: "#3fb950", side: "start", x: 875, y: 198 },
+  { name: "Aniverse_API", lang: "TypeScript", color: "#3178c6", side: "start", x: 770, y: 250 },
 ];
 
 const themes = {
@@ -158,7 +158,7 @@ ${repos.map((r) => {
 <!-- title block (centered, perfectly scaled) -->
 <text x="600" y="295" text-anchor="middle" font-family="${MONO}" font-weight="400" font-size="11" letter-spacing="6" fill="${t.accent}" opacity="0.85">HORIZON I · MISSION LOG</text>
 <text x="600" y="348" text-anchor="middle" font-family="${SANS}" font-weight="700" font-size="34" letter-spacing="4" fill="${t.text}">AHMAD RIFAI</text>
-<text x="600" y="376" text-anchor="middle" font-family="${SANS}" font-weight="300" font-size="13" letter-spacing="2" fill="${t.sub}">Cyber Enthusiast · Building things in the neon grid</text>
+<text x="600" y="380" text-anchor="middle" font-family="${SANS}" font-weight="300" font-size="13" letter-spacing="2" fill="${t.sub}">Cyber Enthusiast · Building things in the neon grid</text>
 
 <!-- top status strip -->
 <rect x="0" y="0" width="${W}" height="40" fill="${t.topbar}"/>
