@@ -25,12 +25,14 @@ function starfield(seed, count, w, h, palette) {
 const MONO = "ui-monospace, 'SF Mono', Menlo, Consolas, monospace";
 const SANS = "'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif";
 
+// x/y = node position; label is drawn 14px left of "end" nodes, 14px right of "start" nodes.
+// Nodes kept OUT of the central title column (roughly 480–720 at y 290–395) so nothing crowds the title.
 const repos = [
-  { name: "student-companion", lang: "Dart · Flutter", color: "#3fb950", side: "end", x: 250, y: 145 },
-  { name: "Project-Halo-Sehat", lang: "Kotlin", color: "#a97bff", side: "end", x: 380, y: 92 },
-  { name: "Menfess-Instagram-Analitics", lang: "TS · Vercel", color: "#3178c6", side: "start", x: 820, y: 110 },
-  { name: "Sistem_Pakar_Medis", lang: "Django", color: "#3fb950", side: "start", x: 875, y: 198 },
-  { name: "Aniverse_API", lang: "TypeScript", color: "#3178c6", side: "start", x: 770, y: 250 },
+  { name: "student-companion", lang: "Dart · Flutter", color: "#3fb950", x: 158, y: 148 },
+  { name: "Project-Halo-Sehat", lang: "Kotlin", color: "#a97bff", x: 312, y: 92 },
+  { name: "Menfess-Instagram-Analitics", lang: "TS · Vercel", color: "#3178c6", x: 878, y: 92 },
+  { name: "Sistem_Pakar_Medis", lang: "Django", color: "#3fb950", x: 1042, y: 148 },
+  { name: "Aniverse_API", lang: "TypeScript", color: "#3178c6", x: 952, y: 208 },
 ];
 
 const themes = {
@@ -140,20 +142,15 @@ function buildHero(variant) {
   <path d="M 220 170 A 380 90 0 0 0 980 170" opacity="0.26"/>
 </g>
 
-<!-- repo nodes -->
-${repos.map((r) => {
-  const lx = r.side === "end" ? r.x - 14 : r.x + 14;
-  const anchor = r.side === "end" ? "end" : "start";
-  return `
+<!-- repo nodes (labels: name above the node, "REPO // lang" below — both centered on the node) -->
+${repos.map((r) => `
       <g>
         <circle cx="${r.x}" cy="${r.y}" r="7" fill="${r.color}" opacity="0.28" filter="url(#blur8)"/>
         <circle cx="${r.x}" cy="${r.y}" r="3.5" fill="${r.color}"/>
         <circle cx="${r.x}" cy="${r.y}" r="1.4" fill="#ffffff" opacity="0.9"/>
-        <line x1="${r.x}" y1="${r.y}" x2="${lx}" y2="${r.y}" stroke="${r.color}" stroke-width="0.7" opacity="0.5"/>
-        <text x="${lx}" y="${r.y - 3}" text-anchor="${anchor}" font-family="${MONO}" font-size="10" font-weight="600" fill="${t.labelMain}">${r.name}</text>
-        <text x="${lx}" y="${r.y + 10}" text-anchor="${anchor}" font-family="${MONO}" font-size="8" fill="${t.labelSub}">REPO // ${r.lang}</text>
-      </g>`;
-}).join("")}
+        <text x="${r.x}" y="${r.y - 10}" text-anchor="middle" font-family="${MONO}" font-size="10" font-weight="600" fill="${t.labelMain}">${r.name}</text>
+        <text x="${r.x}" y="${r.y + 18}" text-anchor="middle" font-family="${MONO}" font-size="8" fill="${t.labelSub}">REPO // ${r.lang}</text>
+      </g>`).join("")}
 
 <!-- title block (centered, perfectly scaled) -->
 <text x="600" y="295" text-anchor="middle" font-family="${MONO}" font-weight="400" font-size="11" letter-spacing="6" fill="${t.accent}" opacity="0.85">HORIZON I · MISSION LOG</text>
