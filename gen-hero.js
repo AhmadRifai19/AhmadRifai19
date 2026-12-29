@@ -155,7 +155,7 @@ ${repos.map((r) => `
 <!-- title block (centered, perfectly scaled) -->
 <text x="600" y="295" text-anchor="middle" font-family="${MONO}" font-weight="400" font-size="11" letter-spacing="6" fill="${t.accent}" opacity="0.85">HORIZON I · MISSION LOG</text>
 <text x="600" y="348" text-anchor="middle" font-family="${SANS}" font-weight="700" font-size="34" letter-spacing="4" fill="${t.text}">AHMAD RIFAI</text>
-<text x="600" y="380" text-anchor="middle" font-family="${SANS}" font-weight="300" font-size="13" letter-spacing="2" fill="${t.sub}">Cyber Enthusiast · Building things in the neon grid</text>
+<text x="600" y="392" text-anchor="middle" font-family="${SANS}" font-weight="300" font-size="13" letter-spacing="2" fill="${t.sub}">Cyber Enthusiast · Building things in the neon grid</text>
 
 <!-- top status strip -->
 <rect x="0" y="0" width="${W}" height="40" fill="${t.topbar}"/>
