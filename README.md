@@ -16,6 +16,10 @@
 
 ## 🛰️ Mission Control
 
+<div align="center">
+  <img src="./assets/profile-frame.svg" alt="Ahmad Rifai — Operator Profile" width="260">
+</div>
+
 > **OPERATOR:** `Ahmad Rifai` · **LOCATION:** Politeknik Negeri Madiun · **STATUS:** 🟢 ONLINE & ACTIVE  
 > Cyber enthusiast & student focused on mobile applications (**Flutter**), backend systems (**Django / Supabase**), and interactive web experiences.
 
