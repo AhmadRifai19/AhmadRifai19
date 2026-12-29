@@ -16,12 +16,19 @@
 
 ## 🛰️ Mission Control
 
-<div align="center">
-  <img src="./assets/profile-frame.svg" alt="Ahmad Rifai — Operator Profile" width="260">
-</div>
-
-> **OPERATOR:** `Ahmad Rifai` · **LOCATION:** Politeknik Negeri Madiun · **STATUS:** 🟢 ONLINE & ACTIVE  
-> Cyber enthusiast & student focused on mobile applications (**Flutter**), backend systems (**Django / Supabase**), and interactive web experiences.
+<table>
+  <tr>
+    <td align="center" width="320">
+      <img src="./assets/profile-frame.svg" alt="Ahmad Rifai — Operator Profile" width="260">
+    </td>
+    <td valign="middle">
+      <p><strong>OPERATOR</strong> — <code>Ahmad Rifai</code><br>
+      <strong>LOCATION</strong> — Politeknik Negeri Madiun<br>
+      <strong>STATUS</strong> — 🟢 ONLINE &amp; ACTIVE</p>
+      <p>Cyber enthusiast & student focused on mobile applications (<strong>Flutter</strong>), backend systems (<strong>Django / Supabase</strong>), and interactive web experiences.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
