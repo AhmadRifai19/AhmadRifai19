@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/orbital-hero-dark.svg?v=15">
-    <img alt="Ahmad Rifai — Cyber Enthusiast · Building things in the neon grid" src="./assets/orbital-hero-light.svg?v=15" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/orbital-hero-dark.svg">
+    <img alt="Ahmad Rifai — Cyber Enthusiast · Building things in the neon grid" src="./assets/orbital-hero-light.svg" width="100%">
   </picture>
 </p>
 
@@ -72,22 +72,16 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
 | **MSN-01** [Project-Halo-Sehat](https://github.com/AhmadRifai19/Project-Halo-Sehat) | Kotlin | 🟡 in orbit |
 | **MSN-02** [Sistem_Pakar_Medis](https://github.com/AhmadRifai19/Sistem_Pakar_Medis) | HTML · Python | 🟡 in orbit |
 
-#### ◢ Instruments
-
-<div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/orbit-telemetry-dark.svg?v=15">
-  <img alt="Mission telemetry: 1 year on GitHub, 1234 contributions, 89 active days, longest streak 12 days" src="./assets/orbit-telemetry-light.svg?v=15" width="100%">
-</picture>
-
-</div>
+#### ◢ Mission telemetry
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=AhmadRifai19&theme=tokyonight&hide_border=true&background=0a0d18&v=5" alt="GitHub Streak" width="98%" />
+<!-- Current streak (now reflecting the full streak incl. private commits) -->
+<img src="https://github-readme-streak-stats.herokuapp.com?user=AhmadRifai19&theme=tokyonight&hide_border=true&background=0a0d18&border_color=1c2333&title_color=7dd3fc&text_color=f5f3ee&stroke_color=e0954a" alt="GitHub Streak" width="98%" />
+
+<!-- Live contribution pattern (dynamic, updates daily) -->
 <br>
-<img src="https://github-profile-trophy.vercel.app/?username=AhmadRifai19&theme=tokyonight&no-frame=true&margin-w=15&column=4" alt="GitHub Trophies" width="98%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AhmadRifai19&bg_color=0a0d18&color=7dd3fc&line=7dd3fc&area=true&area_color=7dd3fc&hide_border=true&radius=12" alt="GitHub Contribution Activity" width="100%" />
 
 </div>
 
@@ -100,7 +94,7 @@ Cyber enthusiast learning **Java & Python**, building small things with big curi
 <div align="center">
 
   <a href="https://ahmadrifai19.github.io/AhmadRifai19/">
-    <img src="./assets/screenshots/orbit-dodge.svg?v=25" alt="Orbit Dodge — dodge debris around a black hole" width="100%">
+    <img src="./assets/screenshots/orbit-dodge.svg" alt="Orbit Dodge — dodge debris around a black hole" width="100%">
   </a>
 
   <p><em>Pilot your ship through an intense asteroid field orbiting a supermassive black hole. Dodge debris, survive the void, and beat your high score!</em></p>
