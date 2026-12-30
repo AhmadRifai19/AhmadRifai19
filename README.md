@@ -40,11 +40,12 @@
 
 ## ⚡ Tech Arsenal
 
+<p align="center">
 <table width="100%">
   <thead>
     <tr>
-      <th align="left" width="18%">Category</th>
-      <th align="left">Technologies</th>
+      <th align="left" width="25%">Category</th>
+      <th align="left" width="75%">Technologies</th>
     </tr>
   </thead>
   <tbody>
@@ -66,22 +67,23 @@
     </tr>
   </tbody>
 </table>
+</p>
 
 **Currently Exploring:**
 
-<table align="center">
+<table align="center" width="100%">
   <tr>
-    <td align="center" width="220">
+    <td align="center" width="33.3%">
       <a href="https://flutter.dev/desktop">
         <img src="https://img.shields.io/badge/Flutter-Desktop_2.0-7dd3fc?style=flat-square&logo=flutter&logoColor=black" alt="Flutter Desktop">
       </a>
     </td>
-    <td align="center" width="220">
+    <td align="center" width="33.3%">
       <a href="https://supabase.com/realtime">
         <img src="https://img.shields.io/badge/RealTime-Data_Sync-7dd3fc?style=flat-square&logo=supabase&logoColor=black" alt="Realtime Sync">
       </a>
     </td>
-    <td align="center" width="220">
+    <td align="center" width="33.3%">
       <a href="https://developers.google.com/machine-learning">
         <img src="https://img.shields.io/badge/On_Device-ML_Models-7dd3fc?style=flat-square&logo=pytorch&logoColor=white" alt="On-Device ML">
       </a>
