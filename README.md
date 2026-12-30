@@ -25,13 +25,16 @@
       <p><strong>OPERATOR</strong> — <code>Ahmad Rifai</code><br>
       <strong>LOCATION</strong> — Politeknik Negeri Madiun<br>
       <strong>STATUS</strong> — 🟢 ONLINE &amp; ACTIVE<br>
-      <strong>SINCE</strong> — <code>2024</code></p>
-      <p>Cyber enthusiast & student focused on mobile applications (<strong>Flutter</strong>), backend systems (<strong>Django / Supabase</strong>), and interactive web experiences. Currently exploring <strong>real-time data pipelines</strong> and <strong>ML inference in mobile</strong>.</p>
+      <strong>FOCUS</strong> — Flutter · Supabase · Django</p>
+      <p>
+        Cyber enthusiast & student building small things with big curiosity. 
+        Ships mobile apps, backend systems, and playful browser experiments. 
+        Currently exploring <strong>real-time data pipelines</strong>, 
+        <strong>on-device ML inference</strong>, and <strong>Flutter desktop</strong>.
+      </p>
     </td>
   </tr>
 </table>
-
-> **BIO** — I build small things with big curiosity: shipping mobile apps, backend systems, and playful browser experiments. Always orbiting something new.
 
 ---
 
@@ -46,9 +49,25 @@
 
 **Currently Exploring:**
 
-<img src="https://img.shields.io/badge/Exploring-Real_Time_Streams-7dd3fc?style=flat-square" alt="Exploring">
-<img src="https://img.shields.io/badge/Exploring-ML_Inference_on_Mobile-7dd3fc?style=flat-square" alt="Exploring">
-<img src="https://img.shields.io/badge/Exploring-Flutter_Desktop-7dd3fc?style=flat-square" alt="Exploring">
+<table align="center">
+  <tr>
+    <td align="center" width="220">
+      <a href="https://flutter.dev/desktop">
+        <img src="https://img.shields.io/badge/Flutter-Desktop_2.0-7dd3fc?style=flat-square&logo=flutter&logoColor=black" alt="Flutter Desktop">
+      </a>
+    </td>
+    <td align="center" width="220">
+      <a href="https://supabase.com/realtime">
+        <img src="https://img.shields.io/badge/RealTime-Data_Sync-7dd3fc?style=flat-square&logo=supabase&logoColor=black" alt="Realtime Sync">
+      </a>
+    </td>
+    <td align="center" width="220">
+      <a href="https://developers.google.com/machine-learning">
+        <img src="https://img.shields.io/badge/On-Device-ML_Models-7dd3fc?style=flat-square&logo=tensorflow&logoColor=white" alt="On-Device ML">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
