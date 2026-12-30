@@ -63,7 +63,7 @@
     </td>
     <td align="center" width="220">
       <a href="https://developers.google.com/machine-learning">
-        <img src="https://img.shields.io/badge/On-Device-ML_Models-7dd3fc?style=flat-square&logo=pytorch&logoColor=white" alt="On-Device ML">
+        <img src="https://img.shields.io/badge/On_Device-ML_Models-7dd3fc?style=flat-square&logo=pytorch&logoColor=white" alt="On-Device ML">
       </a>
     </td>
   </tr>
