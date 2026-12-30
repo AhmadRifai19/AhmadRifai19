@@ -40,34 +40,32 @@
 
 ## ⚡ Tech Arsenal
 
-<p align="center">
-<table width="100%">
+<table>
   <thead>
     <tr>
-      <th align="left" width="25%">Category</th>
-      <th align="left" width="75%">Technologies</th>
+      <th align="left" width="180">Category</th>
+      <th align="left">Technologies</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><strong>Mobile &amp; App</strong></td>
-      <td><a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"></a> <a href="https://dart.dev"><img src="https://img.shields.io/badge/Dart-010101?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"></a> <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"></a></td>
+      <td><a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"></a> <a href="https://dart.dev"><img src="https://img.shields.io/badge/Dart-010101?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"></a> <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"></a><br><img src="https://img.shields.io/badge/-7dd3fc00?style=flat-square" width="100%" height="1" alt=""></td>
     </tr>
     <tr>
       <td><strong>Backend &amp; Data</strong></td>
-      <td><a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a> <a href="https://www.djangoproject.com"><img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"></a> <a href="https://supabase.com"><img src="https://img.shields.io/badge/Supabase-3ECF8C?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase"></a> <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"></a></td>
+      <td><a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a> <a href="https://www.djangoproject.com"><img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"></a> <a href="https://supabase.com"><img src="https://img.shields.io/badge/Supabase-3ECF8C?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase"></a> <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"></a><br><img src="https://img.shields.io/badge/-7dd3fc00?style=flat-square" width="100%" height="1" alt=""></td>
     </tr>
     <tr>
       <td><strong>Frontend &amp; Web</strong></td>
-      <td><a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"></a></td>
+      <td><a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"></a><br><img src="https://img.shields.io/badge/-7dd3fc00?style=flat-square" width="100%" height="1" alt=""></td>
     </tr>
     <tr>
       <td><strong>Tools &amp; Orbit</strong></td>
-      <td><a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" alt="Git"></a> <a href="https://vercel.com"><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"></a> <a href="https://www.linux.org"><img src="https://img.shields.io/badge/Linux-FCC68A?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"></a> <a href="https://code.visualstudio.com"><img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"></a></td>
+      <td><a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" alt="Git"></a> <a href="https://vercel.com"><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"></a> <a href="https://www.linux.org"><img src="https://img.shields.io/badge/Linux-FCC68A?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"></a> <a href="https://code.visualstudio.com"><img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"></a><br><img src="https://img.shields.io/badge/-7dd3fc00?style=flat-square" width="100%" height="1" alt=""></td>
     </tr>
   </tbody>
 </table>
-</p>
 
 **Currently Exploring:**
 
