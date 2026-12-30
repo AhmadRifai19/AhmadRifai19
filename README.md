@@ -138,8 +138,10 @@
 
 <br><br>
 
-<!-- Contribution Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AhmadRifai19&bg_color=0a0d18&color=7dd3fc&line=7dd3fc&area=true&area_color=7dd3fc&hide_border=true&radius=12" alt="GitHub Contribution Activity" width="98%" />
+<!-- Contribution Activity Graph — last 90 days with a dated title -->
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AhmadRifai19&bg_color=0a0d18&color=7dd3fc&line=7dd3fc&area=true&area_color=7dd3fc&hide_border=true&radius=12&days=90&custom_title=Contributions%20%E2%80%94%20last%2090%20days" alt="GitHub Contribution Activity — last 90 days" width="98%" />
+
+<p><sub>📈 Horizontal axis: days of the period (oldest → newest, ending today). Vertical axis: number of contributions per day.</sub></p>
 
 </div>
 
